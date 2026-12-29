@@ -1,1681 +1,850 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lavanya Pothina — Data Analyst Portfolio</title>
-    <meta name="description" content="Lavanya Pothina — Data Analyst specializing in Business Intelligence, Power BI, DAX, SQL, Google Analytics (GA4), Warehouse Management, ShipBob, Google Sheets Automation (Apps Script), VBA, and Claude AI Report Automation.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lavanya Pothina — Data Analyst · BI &amp; Automation</title>
+<meta name="description" content="Lavanya Pothina is a Data Analyst in Hyderabad with 5+ years of experience in Power BI, DAX, SQL, GA4, ShipBob warehouse analytics and report automation with VBA, Apps Script and Claude.">
+<meta name="author" content="Lavanya Pothina">
+<meta name="theme-color" content="#0E0E0C">
+<link rel="canonical" href="https://pillalavanya.vercel.app/">
+<meta property="og:url" content="https://pillalavanya.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lavanya Pothina — Data in. Decisions out.">
+<meta property="og:description" content="Data Analyst with 5+ years turning e-commerce, warehouse and healthcare operations data into decisions. Power BI, SQL, GA4 and automation.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23C8FF3D'/%3E%3Ctext x='32' y='42' font-family='Arial Black,Arial' font-weight='900' font-size='28' text-anchor='middle' fill='%230E0E0C'%3ELP%3C/text%3E%3C/svg%3E">
 
-    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        if (typeof tailwind !== 'undefined') {
-            tailwind.config = {
-                darkMode: 'class',
-                theme: {
-                    extend: {
-                        fontFamily: {
-                            sans: ['Inter', 'system-ui', 'sans-serif'],
-                            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif']
-                        },
-                        colors: {
-                            alabasterCanvas: '#F7F6F2',
-                            pureWhite: '#FFFFFF',
-                            forestDeep: '#1B4332',
-                            forestMid: '#2D6A4F',
-                            forestSoft: '#EDF3F0',
-                            forestBorder: '#C5DBD0',
-                            bronze: '#9A6B2F',
-                            bronzeLight: '#B07D3A',
-                            bronzeSoft: '#F8F2E8',
-                            bronzeBorder: '#E5D2B5',
-                            inkDark: '#1A2420',
-                            inkMuted: '#4A5550',
-                            stoneBorder: '#E4E0D8',
-                            pineObsidian: '#0C1411',
-                            forestSlate: '#131E19',
-                            sageEmerald: '#74C69D',
-                            champagneBronze: '#DFB474',
-                            nightInk: '#F1EFE9',
-                            nightMuted: '#A6B5AE'
-                        }
-                    }
-                }
-            };
-        }
-    </script>
-
-    <style>
-        /* ==============================================================
-           WARM ALABASTER, DEEP FOREST GREEN & BURNISHED BRONZE SYSTEM
-           Day:   #F7F6F2 / #FFFFFF / #1B4332 / #9A6B2F
-           Night: #0C1411 / #131E19 / #74C69D / #DFB474
-           ============================================================== */
-        body {
-            overflow-x: hidden;
-            background-color: #F7F6F2;
-            color: #4A5550;
-        }
-        .dark body {
-            background-color: #0C1411;
-            color: #A6B5AE;
-        }
-
-        /* Ambient Top-of-Page Executive Wash + Subtle Dot-Grid */
-        .hero-ombre-wash {
-            background-color: #F7F6F2;
-            background-image:
-                radial-gradient(rgba(27, 67, 50, 0.06) 1px, transparent 1px),
-                radial-gradient(62% 62% at 14% 16%, rgba(237, 243, 240, 0.96) 0%, rgba(247, 246, 242, 0) 68%),
-                radial-gradient(58% 58% at 88% 20%, rgba(248, 242, 232, 0.95) 0%, rgba(247, 246, 242, 0) 65%),
-                linear-gradient(180deg, #F7F6F2 0%, #FFFFFF 100%);
-            background-size: 24px 24px, 100% 100%, 100% 100%, 100% 100%;
-        }
-        .dark .hero-ombre-wash {
-            background-color: #0C1411;
-            background-image:
-                radial-gradient(rgba(116, 198, 157, 0.07) 1px, transparent 1px),
-                radial-gradient(58% 58% at 18% 18%, rgba(116, 198, 157, 0.12) 0%, rgba(12, 20, 17, 0) 70%),
-                radial-gradient(54% 54% at 86% 24%, rgba(223, 180, 116, 0.10) 0%, rgba(12, 20, 17, 0) 68%),
-                linear-gradient(180deg, #0E1713 0%, #0C1411 100%);
-            background-size: 24px 24px, 100% 100%, 100% 100%, 100% 100%;
-        }
-
-        /* Forest-to-Bronze Brand Gradients */
-        .ombre-btn-bg {
-            background: linear-gradient(135deg, #1B4332 0%, #2D6A4F 62%, #9A6B2F 100%);
-        }
-        .dark .ombre-btn-bg {
-            background: linear-gradient(135deg, #21523D 0%, #2D6A4F 58%, #9A6B2F 100%);
-        }
-        .ombre-soft-bg {
-            background: linear-gradient(135deg, #1B4332 0%, #9A6B2F 100%);
-        }
-        .dark .ombre-soft-bg {
-            background: linear-gradient(135deg, #74C69D 0%, #DFB474 100%);
-        }
-        .ombre-contact-banner {
-            background: linear-gradient(135deg, #1B4332 0%, #24533E 58%, #4A3F26 100%);
-        }
-        .dark .ombre-contact-banner {
-            background: linear-gradient(135deg, #0C1411 0%, #131E19 58%, #3B2E1A 100%);
-        }
-
-        /* Crisp Pure White & Dark Forest Slate Cards */
-        .silk-card {
-            background: rgba(255, 255, 255, 0.96);
-            border: 1px solid #E4E0D8;
-            box-shadow: 0 12px 32px -12px rgba(26, 36, 32, 0.08), 0 2px 8px -2px rgba(27, 67, 50, 0.06);
-        }
-        .dark .silk-card {
-            background: rgba(19, 30, 25, 0.92);
-            border: 1px solid rgba(116, 198, 157, 0.22);
-            box-shadow: 0 16px 38px -10px rgba(4, 9, 7, 0.78), 0 0 0 1px rgba(223, 180, 116, 0.07);
-        }
-
-        /* Scroll Reveal */
-        .reveal {
-            opacity: 0;
-            transform: translateY(18px);
-            transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-        .reveal.is-visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* ==========================================
-           SINGLE-COLOR ANIMATED NAME & KINETIC ROLE
-           ========================================== */
-        .hero-name-interactive {
-            touch-action: pan-y;
-            user-select: none;
-            -webkit-user-select: none;
-        }
-        .word-mask {
-            display: inline-flex;
-            overflow: visible;
-            vertical-align: bottom;
-        }
-        .hero-name-interactive .char {
-            display: inline-block;
-            opacity: 0;
-            filter: blur(8px);
-            transform: translateY(28px) scale(0.95);
-            color: #1B4332;
-            animation: charReveal 0.72s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), filter 0.28s ease;
-            will-change: transform, opacity, filter;
-            cursor: default;
-        }
-        .dark .hero-name-interactive .char {
-            color: #74C69D;
-        }
-        .hero-name-interactive .char.is-revealed {
-            opacity: 1;
-            filter: blur(0px);
-            transform: translateY(0) scale(1);
-            animation: none;
-        }
-        .hero-name-interactive .char.is-active-wave,
-        .hero-name-interactive .char:hover {
-            transform: translateY(-6px) scale(1.06) !important;
-            filter: drop-shadow(0 8px 16px rgba(27, 67, 50, 0.32)) drop-shadow(0 2px 8px rgba(154, 107, 47, 0.28)) !important;
-        }
-        .dark .hero-name-interactive .char.is-active-wave,
-        .dark .hero-name-interactive .char:hover {
-            filter: drop-shadow(0 8px 18px rgba(116, 198, 157, 0.44)) drop-shadow(0 2px 10px rgba(223, 180, 116, 0.38)) !important;
-        }
-
-        @keyframes charReveal {
-            0% { opacity: 0; filter: blur(8px); transform: translateY(28px) scale(0.95); }
-            100% { opacity: 1; filter: blur(0px); transform: translateY(0) scale(1); }
-        }
-
-        /* Blinking Bronze / Champagne Cursor */
-        .role-cursor {
-            display: inline-block;
-            width: 2.5px;
-            height: 1.05em;
-            margin-left: 3px;
-            vertical-align: -0.12em;
-            border-radius: 2px;
-            background-color: #9A6B2F;
-            animation: blinkCursor 0.9s steps(2, start) infinite;
-        }
-        .dark .role-cursor {
-            background-color: #DFB474;
-        }
-        @keyframes blinkCursor {
-            0%, 49% { opacity: 1; }
-            50%, 100% { opacity: 0; }
-        }
-
-        /* Breathing Forest-to-Bronze Underline Bar */
-        .role-underline-bar {
-            height: 3.5px;
-            border-radius: 9999px;
-            background: linear-gradient(90deg, #1B4332 0%, #2D6A4F 48%, #9A6B2F 84%, rgba(154, 107, 47, 0) 100%);
-            transform-origin: left center;
-            animation: underlineBreathe 3.4s ease-in-out infinite;
-        }
-        .dark .role-underline-bar {
-            background: linear-gradient(90deg, #74C69D 0%, #DFB474 84%, rgba(223, 180, 116, 0) 100%);
-        }
-        @keyframes underlineBreathe {
-            0%, 100% { transform: scaleX(0.84); opacity: 0.82; }
-            50% { transform: scaleX(1); opacity: 1; }
-        }
-
-        /* ==========================================
-           UNIFIED .tactile-btn HOVER + TOUCH SYSTEM
-           ========================================== */
-        .tactile-btn {
-            position: relative;
-            overflow: hidden;
-            isolation: isolate;
-            touch-action: manipulation;
-            -webkit-tap-highlight-color: transparent;
-            --btn-x: 50%;
-            --btn-y: 50%;
-            --mag-x: 0px;
-            --mag-y: 0px;
-            transform: translate3d(var(--mag-x), var(--mag-y), 0) scale(1);
-            transition:
-                transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
-                box-shadow 0.24s ease,
-                border-color 0.24s ease,
-                background-color 0.24s ease,
-                color 0.24s ease;
-        }
-        .tactile-btn::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            border-radius: inherit;
-            background: radial-gradient(
-                125px circle at var(--btn-x) var(--btn-y),
-                rgba(223, 180, 116, 0.28),
-                rgba(116, 198, 157, 0.22) 48%,
-                transparent 74%
-            );
-            opacity: 0;
-            transition: opacity 0.25s ease;
-            pointer-events: none;
-            z-index: 0;
-        }
-        .tactile-btn::after {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -80%;
-            width: 55%;
-            height: 200%;
-            background: linear-gradient(
-                105deg,
-                rgba(255, 255, 255, 0) 0%,
-                rgba(255, 255, 255, 0.38) 50%,
-                rgba(255, 255, 255, 0) 100%
-            );
-            transform: skewX(-22deg) translateX(0);
-            opacity: 0;
-            pointer-events: none;
-            z-index: 1;
-        }
-        .tactile-btn > * {
-            position: relative;
-            z-index: 2;
-        }
-        @media (hover: hover) {
-            .tactile-btn:hover {
-                transform: translate3d(var(--mag-x), calc(var(--mag-y) - 3px), 0) scale(1.02);
-                box-shadow: 0 12px 26px -6px rgba(27, 67, 50, 0.22), 0 4px 14px -2px rgba(154, 107, 47, 0.22);
-            }
-            .tactile-btn:hover::before { opacity: 1; }
-            .tactile-btn:hover::after {
-                opacity: 1;
-                animation: sheenSweep 0.68s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-            }
-        }
-        .tactile-btn.is-touched {
-            box-shadow: 0 0 0 2px rgba(154, 107, 47, 0.48), 0 12px 26px -6px rgba(27, 67, 50, 0.26);
-            border-color: rgba(154, 107, 47, 0.68) !important;
-        }
-        .dark .tactile-btn.is-touched {
-            box-shadow: 0 0 0 2px rgba(223, 180, 116, 0.52), 0 12px 26px -6px rgba(4, 9, 7, 0.72);
-            border-color: rgba(223, 180, 116, 0.68) !important;
-        }
-        .tactile-btn.is-touched::before { opacity: 1; }
-        .tactile-btn.is-touched::after {
-            opacity: 1;
-            animation: sheenSweep 0.62s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-        }
-        .tactile-btn.is-pressing {
-            transform: translate3d(0, 0, 0) scale(0.96) !important;
-        }
-        @keyframes sheenSweep {
-            0% { transform: skewX(-22deg) translateX(0); }
-            100% { transform: skewX(-22deg) translateX(420%); }
-        }
-        .btn-ripple {
-            position: absolute;
-            border-radius: 9999px;
-            pointer-events: none;
-            transform: translate(-50%, -50%) scale(0);
-            background: radial-gradient(circle, rgba(255, 255, 255, 0.74) 0%, rgba(223, 180, 116, 0.42) 48%, rgba(116, 198, 157, 0) 100%);
-            animation: rippleExpand 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-            z-index: 1;
-        }
-        @keyframes rippleExpand {
-            0% { transform: translate(-50%, -50%) scale(0); opacity: 0.92; }
-            100% { transform: translate(-50%, -50%) scale(2.8); opacity: 0; }
-        }
-
-        /* ==========================================
-           3D SHOWCASE STAGE (FOREST & BRONZE)
-           ========================================== */
-        .spatial-stage-bg {
-            background:
-                radial-gradient(56% 52% at 50% 48%, rgba(27, 67, 50, 0.11) 0%, rgba(248, 242, 232, 0.72) 44%, rgba(255, 255, 255, 0.98) 82%),
-                linear-gradient(155deg, #FFFFFF 0%, #F7F6F2 52%, #EDF3F0 100%);
-        }
-        .dark .spatial-stage-bg {
-            background:
-                radial-gradient(58% 54% at 50% 48%, rgba(116, 198, 157, 0.14) 0%, rgba(223, 180, 116, 0.11) 44%, rgba(12, 20, 17, 0.98) 82%),
-                linear-gradient(155deg, #131E19 0%, #0C1411 100%);
-        }
-
-        .orbital-ring-track {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            width: min(820px, 86vw);
-            height: 150px;
-            transform: translate(-50%, -50%) rotateX(72deg);
-            border-radius: 9999px;
-            border: 1.5px solid rgba(27, 67, 50, 0.24);
-            box-shadow:
-                inset 0 0 36px rgba(154, 107, 47, 0.1),
-                0 0 42px rgba(27, 67, 50, 0.1);
-            pointer-events: none;
-            z-index: 0;
-        }
-        .dark .orbital-ring-track {
-            border-color: rgba(116, 198, 157, 0.25);
-            box-shadow:
-                inset 0 0 40px rgba(223, 180, 116, 0.12),
-                0 0 48px rgba(116, 198, 157, 0.14);
-        }
-
-        .spatial-viewport {
-            perspective: 1200px;
-            transform-style: preserve-3d;
-            touch-action: pan-y;
-            user-select: none;
-            -webkit-user-select: none;
-        }
-
-        .spatial-card {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            width: 248px;
-            height: 332px;
-            border-radius: 22px;
-            background: #FFFFFF;
-            border: 1.5px solid #E4E0D8;
-            box-shadow: 0 16px 36px -8px rgba(26, 36, 32, 0.14), 0 4px 12px rgba(27, 67, 50, 0.06);
-            overflow: hidden;
-            will-change: transform, opacity, filter;
-            cursor: pointer;
-            transition: border-color 0.3s ease, box-shadow 0.3s ease;
-        }
-        .dark .spatial-card {
-            background: #131E19;
-            border-color: rgba(116, 198, 157, 0.22);
-            box-shadow: 0 18px 42px -8px rgba(4, 9, 7, 0.84);
-        }
-
-        @media (max-width: 640px) {
-            .spatial-card {
-                width: 200px;
-                height: 274px;
-                border-radius: 18px;
-            }
-        }
-
-        .spatial-card.is-active {
-            border: 2px solid #1B4332;
-            box-shadow:
-                0 0 0 3px rgba(154, 107, 47, 0.32),
-                0 22px 52px -10px rgba(27, 67, 50, 0.26),
-                0 8px 22px -4px rgba(154, 107, 47, 0.2);
-        }
-        .dark .spatial-card.is-active {
-            border: 2px solid #74C69D;
-            box-shadow:
-                0 0 0 2.5px rgba(223, 180, 116, 0.38),
-                0 22px 56px -10px rgba(116, 198, 157, 0.22),
-                0 10px 26px rgba(4, 9, 7, 0.9);
-        }
-
-        .spatial-card:not(.is-active):hover {
-            border-color: #9A6B2F;
-        }
-        .dark .spatial-card:not(.is-active):hover {
-            border-color: #DFB474;
-        }
-
-        /* Vertical Forest-to-Bronze Timeline Spine */
-        .timeline-ombre-spine {
-            position: relative;
-        }
-        .timeline-ombre-spine::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0;
-            bottom: 0;
-            width: 3px;
-            border-radius: 9999px;
-            background: linear-gradient(180deg, #1B4332 0%, #2D6A4F 50%, #9A6B2F 100%);
-        }
-        .dark .timeline-ombre-spine::before {
-            background: linear-gradient(180deg, #74C69D 0%, #2D6A4F 50%, #DFB474 100%);
-        }
-
-        /* Toast Notification */
-        #copy-toast {
-            transform: translate(-50%, 24px);
-            opacity: 0;
-            pointer-events: none;
-            transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.32s ease;
-        }
-        #copy-toast.is-visible {
-            transform: translate(-50%, 0);
-            opacity: 1;
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
-        }
-
-        /* Clean Executive Print Styles */
-        @media print {
-            header, .no-print, #showcase, #case-study-modal, #copy-toast {
-                display: none !important;
-            }
-            body {
-                background: #FFFFFF !important;
-                color: #1A2420 !important;
-                font-size: 10pt;
-            }
-            .silk-card {
-                box-shadow: none !important;
-                border-color: #C5DBD0 !important;
-                background: #FFFFFF !important;
-            }
-            section {
-                padding-top: 1.25rem !important;
-                padding-bottom: 1.25rem !important;
-                border-color: #E4E0D8 !important;
-            }
-            .reveal { opacity: 1 !important; transform: none !important; }
-        }
-    </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
 </head>
-<body class="font-sans antialiased bg-alabasterCanvas text-inkMuted dark:bg-pineObsidian dark:text-nightMuted selection:bg-forestSoft selection:text-forestDeep transition-colors duration-300">
 
-    <!-- ==========================================
-         1. STICKY GLASSMORPHIC NAVBAR
-         ========================================== -->
-    <header class="sticky top-0 z-40 bg-pureWhite/88 dark:bg-pineObsidian/88 backdrop-blur-md border-b border-stoneBorder dark:border-sageEmerald/20 transition-colors">
-        <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
-            <!-- Brand Wordmark (Single Solid Deep Forest Green in Day / Soft Sage-Emerald in Night) -->
-            <a href="#top" class="font-display font-extrabold text-base sm:text-lg tracking-tight text-forestDeep dark:text-sageEmerald inline-flex items-center gap-2 shrink-0">
-                <span>Lavanya Pothina</span>
-                <span class="w-2.5 h-2.5 rounded-full ombre-soft-bg inline-block" aria-hidden="true"></span>
-            </a>
+<body>
 
-            <!-- Desktop Navigation -->
-            <nav class="hidden lg:flex items-center gap-6" aria-label="Primary Navigation">
-                <a href="#showcase" class="text-sm font-semibold text-inkMuted dark:text-nightMuted hover:text-forestDeep dark:hover:text-champagneBronze transition-colors">Showcase</a>
-                <a href="#journey" class="text-sm font-semibold text-inkMuted dark:text-nightMuted hover:text-forestDeep dark:hover:text-champagneBronze transition-colors">Journey</a>
-                <a href="#skills" class="text-sm font-semibold text-inkMuted dark:text-nightMuted hover:text-forestDeep dark:hover:text-champagneBronze transition-colors">Skills</a>
-                <a href="#education" class="text-sm font-semibold text-inkMuted dark:text-nightMuted hover:text-forestDeep dark:hover:text-champagneBronze transition-colors">Education</a>
-                <a href="#contact" class="text-sm font-semibold text-inkMuted dark:text-nightMuted hover:text-forestDeep dark:hover:text-champagneBronze transition-colors">Contact</a>
-            </nav>
+<!-- ============ SVG SPRITE ============ -->
+<svg width="0" height="0" class="absolute" aria-hidden="true">
+  <defs>
+    <symbol id="st-burst" viewBox="0 0 100 100"><polygon id="burst-poly" fill="currentColor"/></symbol>
+    <symbol id="st-spark" viewBox="0 0 100 100"><path fill="currentColor" d="M50 0C54 30 70 46 100 50C70 54 54 70 50 100C46 70 30 54 0 50C30 46 46 30 50 0Z"/></symbol>
+    <symbol id="st-flower" viewBox="0 0 100 100"><g fill="currentColor"><circle cx="50" cy="26" r="24"/><circle cx="74" cy="50" r="24"/><circle cx="50" cy="74" r="24"/><circle cx="26" cy="50" r="24"/><circle cx="50" cy="50" r="22"/></g></symbol>
+    <symbol id="i-ne" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-dl" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></g></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
 
-            <!-- Right Actions -->
-            <div class="flex items-center gap-2 no-print">
-                <button id="theme-toggle" type="button" aria-label="Toggle Day and Night Mode" class="tactile-btn p-2 rounded-xl border border-stoneBorder dark:border-sageEmerald/25 bg-pureWhite dark:bg-forestSlate text-forestDeep dark:text-champagneBronze">
-                    <svg id="icon-sun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
-                    <svg id="icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
-                </button>
+<!-- ============ PRELOADER ============ -->
+<div id="loader" class="on-dark" aria-hidden="true">
+  <div class="w-[min(80vw,440px)]">
+    <div class="flex items-end justify-between font-display text-[clamp(3.5rem,12vw,6.5rem)] font-extrabold leading-none tracking-tight">
+      <span>LP<span class="text-lime">.</span></span>
+      <span id="loader-n" class="tabular-nums">0</span>
+    </div>
+    <div class="mt-5 h-1 w-full bg-white/15"><div id="loader-bar" class="bar-fill h-full bg-lime"></div></div>
+    <p class="mt-4 font-mono text-xs uppercase tracking-[.2em] text-paper/60">Loading portfolio</p>
+  </div>
+</div>
 
-                <button type="button" onclick="window.print()" class="tactile-btn hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-stoneBorder dark:border-sageEmerald/25 bg-pureWhite dark:bg-forestSlate text-xs font-semibold text-inkDark dark:text-nightInk">
-                    <svg class="w-3.5 h-3.5 text-forestDeep dark:text-champagneBronze" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
-                    <span>Print / PDF</span>
-                </button>
+<div id="cursor" aria-hidden="true"><span></span></div>
 
-                <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="tactile-btn lg:hidden p-2 rounded-xl border border-stoneBorder dark:border-sageEmerald/25 bg-pureWhite dark:bg-forestSlate text-forestDeep dark:text-sageEmerald">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-                </button>
-            </div>
-        </div>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[400] focus:rounded-full focus:bg-lime focus:px-5 focus:py-3 focus:font-semibold focus:text-ink">Skip to content</a>
 
-        <!-- Mobile Dropdown Drawer -->
-        <div id="mobile-nav" class="hidden lg:hidden border-t border-stoneBorder dark:border-sageEmerald/20 bg-pureWhite dark:bg-pineObsidian px-5 py-4 space-y-1">
-            <a href="#showcase" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-inkDark dark:text-nightInk hover:bg-forestSoft dark:hover:bg-forestSlate">Showcase</a>
-            <a href="#journey" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-inkDark dark:text-nightInk hover:bg-forestSoft dark:hover:bg-forestSlate">Journey</a>
-            <a href="#skills" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-inkDark dark:text-nightInk hover:bg-forestSoft dark:hover:bg-forestSlate">Skills</a>
-            <a href="#education" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-inkDark dark:text-nightInk hover:bg-forestSoft dark:hover:bg-forestSlate">Education</a>
-            <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-xl text-sm font-semibold text-inkDark dark:text-nightInk hover:bg-forestSoft dark:hover:bg-forestSlate">Contact</a>
-            <button type="button" onclick="window.print()" class="tactile-btn w-full mt-2 px-3 py-2.5 rounded-xl border border-stoneBorder dark:border-sageEmerald/25 text-xs font-semibold text-forestDeep dark:text-sageEmerald">
-                <span>Print / PDF Resume</span>
-            </button>
-        </div>
-    </header>
+<!-- ============ NAV ============ -->
+<header id="nav" class="on-dark fixed inset-x-0 top-3 z-50 px-3">
+  <div class="mx-auto flex max-w-5xl items-center justify-between rounded-full bg-ink/90 py-2 pl-2 pr-2 text-paper shadow-[0_20px_50px_-20px_rgba(0,0,0,.6)] ring-1 ring-white/10 backdrop-blur-xl">
+    <a href="#top" class="flex items-center gap-3 rounded-full pr-3" aria-label="Lavanya Pothina, back to top">
+      <span class="grid size-11 place-items-center rounded-full bg-lime font-display text-lg font-extrabold text-ink">LP</span>
+      <span class="font-display text-xl font-bold tracking-tight">lavanya<span class="text-lime">.</span></span>
+    </a>
+    <nav class="hidden items-center gap-1 lg:flex" aria-label="Primary">
+      <a data-link href="#work" class="rounded-full px-4 py-2 text-sm font-medium text-paper/75 transition hover:bg-white/10 hover:text-paper [&.active]:bg-white/10 [&.active]:text-paper">Work</a>
+      <a data-link href="#services" class="rounded-full px-4 py-2 text-sm font-medium text-paper/75 transition hover:bg-white/10 hover:text-paper [&.active]:bg-white/10 [&.active]:text-paper">What I do</a>
+      <a data-link href="#experience" class="rounded-full px-4 py-2 text-sm font-medium text-paper/75 transition hover:bg-white/10 hover:text-paper [&.active]:bg-white/10 [&.active]:text-paper">Experience</a>
+      <a data-link href="#skills" class="rounded-full px-4 py-2 text-sm font-medium text-paper/75 transition hover:bg-white/10 hover:text-paper [&.active]:bg-white/10 [&.active]:text-paper">Skills</a>
+      <a data-link href="#education" class="rounded-full px-4 py-2 text-sm font-medium text-paper/75 transition hover:bg-white/10 hover:text-paper [&.active]:bg-white/10 [&.active]:text-paper">Education</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="#contact" data-magnetic class="rounded-full bg-lime px-5 py-3 text-sm font-semibold text-ink transition hover:bg-white">Let&rsquo;s talk</a>
+      <button id="menu-btn" type="button" class="grid size-11 place-items-center rounded-full bg-white/10 transition hover:bg-white/20 lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <span class="flex w-5 flex-col gap-[5px]"><span class="h-[2px] w-full rounded bg-paper"></span><span class="ml-auto h-[2px] w-3/5 rounded bg-paper"></span></span>
+      </button>
+    </div>
+  </div>
+</header>
 
-    <main id="top">
+<!-- ============ FULL-SCREEN MENU (mobile) ============ -->
+<div id="menu" class="on-dark fixed inset-0 z-[70] flex flex-col bg-ink px-5 pb-8 pt-3 text-paper" aria-hidden="true">
+  <div class="flex items-center justify-between">
+    <span class="grid size-11 place-items-center rounded-full bg-lime font-display text-lg font-extrabold text-ink">LP</span>
+    <button id="menu-close" type="button" class="grid size-11 place-items-center rounded-full bg-white/10" aria-label="Close menu"><svg class="size-5"><use href="#i-x"/></svg></button>
+  </div>
+  <nav class="mt-10 flex flex-1 flex-col justify-center gap-1" aria-label="Mobile">
+    <a href="#work" style="--i:0" class="m-link font-display text-[clamp(2.6rem,13vw,4.5rem)] font-extrabold uppercase leading-[1.02] tracking-[-0.04em] hover:text-lime">Work</a>
+    <a href="#services" style="--i:1" class="m-link font-display text-[clamp(2.6rem,13vw,4.5rem)] font-extrabold uppercase leading-[1.02] tracking-[-0.04em] hover:text-lime">What I do</a>
+    <a href="#experience" style="--i:2" class="m-link font-display text-[clamp(2.6rem,13vw,4.5rem)] font-extrabold uppercase leading-[1.02] tracking-[-0.04em] hover:text-lime">Experience</a>
+    <a href="#skills" style="--i:3" class="m-link font-display text-[clamp(2.6rem,13vw,4.5rem)] font-extrabold uppercase leading-[1.02] tracking-[-0.04em] hover:text-lime">Skills</a>
+    <a href="#education" style="--i:4" class="m-link font-display text-[clamp(2.6rem,13vw,4.5rem)] font-extrabold uppercase leading-[1.02] tracking-[-0.04em] hover:text-lime">Education</a>
+    <a href="#contact" style="--i:5" class="m-link font-display text-[clamp(2.6rem,13vw,4.5rem)] font-extrabold uppercase leading-[1.02] tracking-[-0.04em] text-lime">Contact</a>
+  </nav>
+  <div class="flex flex-wrap items-center gap-x-6 gap-y-3"><p class="font-mono text-xs uppercase tracking-[.2em] text-paper/50">Hyderabad, India &middot; Data Analyst</p><a href="https://www.linkedin.com/in/pilla-lavanya-13568112a/" target="_blank" rel="noopener noreferrer me" class="font-mono text-xs uppercase tracking-[.2em] text-lime">LinkedIn &nearr;</a></div>
+</div>
 
-        <!-- ==========================================
-             2. HERO SECTION (FOREST GREEN & BRONZE)
-             ========================================== -->
-        <section class="relative py-16 sm:py-22 hero-ombre-wash border-b border-stoneBorder dark:border-sageEmerald/15 overflow-hidden">
-            <div class="pointer-events-none absolute -top-24 -left-20 w-80 h-80 rounded-full bg-forestDeep/8 dark:bg-sageEmerald/10 blur-3xl" aria-hidden="true"></div>
-            <div class="pointer-events-none absolute top-10 -right-24 w-96 h-96 rounded-full bg-bronze/10 dark:bg-champagneBronze/10 blur-3xl" aria-hidden="true"></div>
+<main id="main">
 
-            <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
-                <div class="max-w-4xl reveal">
-                    <!-- Live Pulsing Executive Status Pill -->
-                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-pureWhite/95 dark:bg-forestSlate border border-stoneBorder dark:border-sageEmerald/25 text-xs font-semibold text-inkDark dark:text-nightInk mb-6 shadow-sm">
-                        <span class="relative flex h-2.5 w-2.5">
-                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-bronze dark:bg-champagneBronze opacity-75"></span>
-                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 ombre-btn-bg"></span>
-                        </span>
-                        <span>Data Analyst &bull; 5+ Years Experience</span>
-                    </div>
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section id="top" data-nav class="on-dark relative isolate overflow-hidden rounded-b-[2.5rem] bg-ink text-paper sm:rounded-b-[4.5rem]">
+  <div class="mx-auto grid min-h-[100svh] w-full max-w-[1320px] items-center gap-8 px-5 pb-24 pt-32 sm:px-8 lg:grid-cols-12 lg:gap-6 lg:pb-20" id="hero-grid">
 
-                    <!-- Animated Single-Color Name (Strictly #1B4332 Day / #74C69D Night) -->
-                    <h1 id="hero-name" class="hero-name-interactive font-display font-extrabold text-4xl sm:text-5xl lg:text-[4rem] tracking-tight leading-[1.12] mb-4" aria-label="Lavanya Pothina">
-                        Lavanya Pothina
-                    </h1>
+    <div class="lg:col-span-7">
+      <p class="flex flex-wrap items-baseline gap-x-3 gap-y-1" data-hero data-reveal>
+        <span class="text-base font-semibold sm:text-lg">Lavanya Pothina</span>
+        <span class="text-base text-paper/60 sm:text-lg">Data Analyst &middot; BI &amp; Automation</span>
+      </p>
 
-                    <!-- Kinetic Role Typewriter-Morph -->
-                    <div class="mb-5">
-                        <p class="font-display font-semibold text-lg sm:text-2xl text-inkDark dark:text-nightInk leading-snug min-h-[2.25rem] flex flex-wrap items-center gap-x-2">
-                            <span class="text-inkMuted dark:text-nightMuted">Specializing in</span>
-                            <span class="inline-flex items-center">
-                                <span id="role-rotator-text" class="text-forestDeep dark:text-sageEmerald font-bold">Business Intelligence &amp; Power BI</span>
-                                <span class="role-cursor" aria-hidden="true"></span>
-                            </span>
-                        </p>
-                        <div class="role-underline-bar w-56 sm:w-72 mt-2.5"></div>
-                    </div>
+      <h1 data-hero data-split class="mt-6 font-display text-[clamp(3.3rem,8.4vw,7.6rem)] font-extrabold uppercase leading-[.88] tracking-[-0.03em]">
+        Data in<span class="text-lime">.</span> <svg class="ml-1 inline-block size-[.62em] translate-y-[.04em] animate-spin-slow text-lime" aria-hidden="true"><use href="#st-burst"/></svg><br>
+        Decisions<br>
+        out<span class="text-lime">.</span>
+      </h1>
 
-                    <!-- Executive Summary -->
-                    <p class="text-base sm:text-lg text-inkMuted dark:text-nightMuted leading-relaxed mb-6 max-w-3xl">
-                        Data Analyst with 5+ years of experience transforming multi-channel e-commerce (Amazon, Shopify), warehouse fulfillment (ShipBob), and healthcare operations data into actionable business insights using Power BI, DAX, Power Query, SQL, Google Analytics (GA4), Google Sheets Automation (Apps Script), Advanced Excel, VBA, and Claude (AI) automation.
-                    </p>
+      <p data-hero data-reveal style="--d:250ms" class="mt-8 max-w-[34rem] text-lg leading-relaxed text-paper/75 sm:text-xl">
+        I turn messy e-commerce, warehouse and healthcare operations data into dashboards and reports people can act on &mdash; with Power BI, SQL, GA4 and a lot of automation.
+      </p>
 
-                    <!-- Quick Pill Row -->
-                    <div class="flex flex-wrap items-center gap-2 mb-8">
-                        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-pureWhite/95 dark:bg-forestSlate border border-stoneBorder dark:border-sageEmerald/25 text-xs font-medium text-inkDark dark:text-nightInk">
-                            <svg class="w-3.5 h-3.5 text-forestDeep dark:text-sageEmerald" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                            Hyderabad, Telangana
-                        </span>
-                        <a href="tel:+919985485301" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-pureWhite/95 dark:bg-forestSlate border border-stoneBorder dark:border-sageEmerald/25 text-xs font-medium text-inkDark dark:text-nightInk hover:border-bronze dark:hover:border-champagneBronze transition-colors">
-                            <svg class="w-3.5 h-3.5 text-bronze dark:text-champagneBronze" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-                            +91 9985485301
-                        </a>
-                        <a href="mailto:pillalavanya04@gmail.com" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-pureWhite/95 dark:bg-forestSlate border border-stoneBorder dark:border-sageEmerald/25 text-xs font-medium text-inkDark dark:text-nightInk hover:border-bronze dark:hover:border-champagneBronze transition-colors">
-                            <svg class="w-3.5 h-3.5 text-forestDeep dark:text-sageEmerald" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                            pillalavanya04@gmail.com
-                        </a>
-                        <span class="inline-flex items-center px-3 py-1.5 rounded-full bg-bronzeSoft dark:bg-forestSlate border border-bronzeBorder dark:border-champagneBronze/30 text-xs font-semibold text-bronze dark:text-champagneBronze">
-                            Power BI &bull; DAX &bull; Power Query &bull; Excel &bull; VBA &bull; Apps Script &bull; Claude AI &bull; SQL &bull; GA4 &bull; ShipBob
-                        </span>
-                    </div>
-
-                    <!-- Tactile CTAs -->
-                    <div class="flex flex-wrap items-center gap-3.5 no-print">
-                        <a href="#showcase" class="tactile-btn ombre-btn-bg inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl text-pureWhite text-sm font-semibold shadow-md">
-                            <span>Explore Showcase</span>
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                        </a>
-                        <a href="#journey" class="tactile-btn inline-flex items-center justify-center px-6 py-3 rounded-xl bg-pureWhite dark:bg-forestSlate border border-stoneBorder dark:border-sageEmerald/30 text-inkDark dark:text-nightInk text-sm font-semibold">
-                            <span>View My Journey</span>
-                        </a>
-                        <button type="button" onclick="window.print()" class="tactile-btn inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-bronzeSoft dark:bg-forestSlate border border-bronzeBorder dark:border-champagneBronze/30 text-bronze dark:text-champagneBronze text-sm font-semibold">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                            <span>Download / Print PDF</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- 4-Stat Impact Strip -->
-                <div class="reveal mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                    <div class="silk-card p-5 rounded-2xl border-t-4 border-t-[#1B4332] dark:border-t-[#74C69D]">
-                        <p class="font-display font-bold text-lg text-inkDark dark:text-nightInk">5+ Years Experience</p>
-                        <p class="text-xs text-inkMuted dark:text-nightMuted mt-1">E-Commerce &amp; Healthcare BI</p>
-                    </div>
-                    <div class="silk-card p-5 rounded-2xl border-t-4 border-t-[#9A6B2F] dark:border-t-[#DFB474]">
-                        <p class="font-display font-bold text-lg text-inkDark dark:text-nightInk">Power BI &amp; DAX</p>
-                        <p class="text-xs text-inkMuted dark:text-nightMuted mt-1">SQL, Power Query &amp; GA4</p>
-                    </div>
-                    <div class="silk-card p-5 rounded-2xl border-t-4 border-t-[#2D6A4F] dark:border-t-[#74C69D]">
-                        <p class="font-display font-bold text-lg text-inkDark dark:text-nightInk">AI + VBA Automation</p>
-                        <p class="text-xs text-inkMuted dark:text-nightMuted mt-1">Claude AI, VBA &amp; Apps Script</p>
-                    </div>
-                    <div class="silk-card p-5 rounded-2xl border-t-4 border-t-[#B07D3A] dark:border-t-[#DFB474]">
-                        <p class="font-display font-bold text-lg text-inkDark dark:text-nightInk">88% M. Pharmacy</p>
-                        <p class="text-xs text-inkMuted dark:text-nightMuted mt-1">5 Papers (incl. 67th IPC)</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==========================================
-             3. PORTFOLIO SHOWCASE STAGE (6 CARDS)
-             ========================================== -->
-        <section id="showcase" aria-label="Portfolio Showcase" class="py-16 sm:py-22 bg-alabasterCanvas dark:bg-pineObsidian border-b border-stoneBorder dark:border-sageEmerald/15">
-            <div class="max-w-7xl mx-auto px-4 sm:px-8">
-                <!-- Orbiting Showcase Stage -->
-                <div id="spatial-stage-container" class="reveal relative rounded-3xl spatial-stage-bg border border-stoneBorder dark:border-sageEmerald/25 shadow-xl overflow-hidden">
-                    <div id="spatial-viewport" class="spatial-viewport relative w-full h-[430px] sm:h-[480px] cursor-grab active:cursor-grabbing">
-                        <div class="orbital-ring-track" aria-hidden="true"></div>
-                    </div>
-
-                    <div class="relative z-30 px-5 sm:px-8 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-stoneBorder dark:border-sageEmerald/20 bg-pureWhite/88 dark:bg-pineObsidian/85 backdrop-blur-md">
-                        <div class="min-w-0">
-                            <p id="active-card-meta" class="text-xs font-bold text-bronze dark:text-champagneBronze uppercase tracking-wider truncate"></p>
-                            <h3 id="active-card-title" class="font-display font-bold text-lg sm:text-xl text-inkDark dark:text-nightInk truncate mt-0.5"></h3>
-                        </div>
-                        <button type="button" onclick="openActiveCaseStudy()" class="tactile-btn ombre-btn-bg shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-pureWhite text-xs font-semibold shadow-sm">
-                            <span>View Case Study</span>
-                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Controls Below Stage -->
-                <div class="reveal mt-5 flex flex-wrap items-center justify-between gap-4">
-                    <div class="flex items-center gap-3">
-                        <button id="orbit-toggle-btn" type="button" onclick="toggleAutoOrbit()" class="tactile-btn inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-pureWhite dark:bg-forestSlate border border-stoneBorder dark:border-sageEmerald/25 text-xs font-semibold text-inkDark dark:text-nightInk">
-                            <svg id="orbit-pause-icon" class="w-3.5 h-3.5 text-forestDeep dark:text-champagneBronze" fill="currentColor" viewBox="0 0 24 24"><path d="M6 5h4v14H6V5zm8 0h4v14h-4V5z"/></svg>
-                            <svg id="orbit-play-icon" class="w-3.5 h-3.5 text-forestDeep dark:text-champagneBronze hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                            <span id="orbit-toggle-label">Auto-Orbit: On</span>
-                        </button>
-                        <span id="spatial-counter" class="text-xs font-bold text-inkMuted dark:text-nightMuted tabular-nums">01 / 06</span>
-                    </div>
-
-                    <div id="spatial-dots" class="flex items-center gap-1.5" role="tablist" aria-label="Select portfolio card"></div>
-
-                    <div class="flex items-center gap-2">
-                        <button type="button" onclick="stepCarousel(-1)" aria-label="Previous Card" class="tactile-btn w-10 h-10 rounded-full bg-pureWhite dark:bg-forestSlate border border-stoneBorder dark:border-sageEmerald/25 text-forestDeep dark:text-sageEmerald flex items-center justify-center shadow-sm">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
-                        </button>
-                        <button type="button" onclick="stepCarousel(1)" aria-label="Next Card" class="tactile-btn w-10 h-10 rounded-full bg-pureWhite dark:bg-forestSlate border border-stoneBorder dark:border-sageEmerald/25 text-forestDeep dark:text-sageEmerald flex items-center justify-center shadow-sm">
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==========================================
-             4. CHRONOLOGICAL "MY JOURNEY" TIMELINE
-             ========================================== -->
-        <section id="journey" class="py-20 sm:py-24 bg-pureWhite dark:bg-pineObsidian border-b border-stoneBorder dark:border-sageEmerald/15">
-            <div class="max-w-5xl mx-auto px-5 sm:px-8">
-                <div class="mb-12 reveal">
-                    <p class="text-xs font-bold uppercase tracking-widest text-bronze dark:text-champagneBronze mb-2">Career Experience</p>
-                    <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-inkDark dark:text-nightInk">My Journey</h2>
-                </div>
-
-                <div class="timeline-ombre-spine ml-3 sm:ml-4 pl-7 sm:pl-10 space-y-9">
-                    <article class="relative reveal">
-                        <span class="absolute -left-[35px] sm:-left-[47px] top-6 w-4 h-4 rounded-full ombre-btn-bg ring-4 ring-forestSoft dark:ring-pineObsidian shadow-md"></span>
-                        <div class="silk-card rounded-2xl p-6 sm:p-8">
-                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-                                <div>
-                                    <h3 class="font-display font-bold text-xl text-inkDark dark:text-nightInk">Data Analyst</h3>
-                                    <p class="text-sm font-semibold text-forestDeep dark:text-champagneBronze">ICP Solutions (Especially Yours) &mdash; Hyderabad</p>
-                                </div>
-                                <span class="inline-flex items-center px-3 py-1 rounded-full bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/30 text-xs font-semibold text-forestDeep dark:text-sageEmerald self-start">
-                                    Sep 2025 &ndash; Present
-                                </span>
-                            </div>
-                            <ul class="space-y-2.5 text-sm text-inkMuted dark:text-nightMuted leading-relaxed list-disc pl-5 marker:text-bronze dark:marker:text-champagneBronze">
-                                <li><strong class="text-inkDark dark:text-nightInk">ETL &amp; Data Cleaning:</strong> Extracted, cleaned, and modeled multi-channel sales, warehouse fulfillment, and web traffic data from Amazon, Shopify, ShipBob, Google Analytics (GA4), and company sites using Power Query, SQL, Google Sheets, and Advanced Excel.</li>
-                                <li><strong class="text-inkDark dark:text-nightInk">BI Dashboards &amp; DAX:</strong> Built interactive Power BI dashboards and Excel reports with DAX measures&mdash;incorporating Google Analytics (GA4) traffic, user behavior, and funnel metrics&mdash;to track sales trends, conversion rates, inventory health, and marketing ROI.</li>
-                                <li><strong class="text-inkDark dark:text-nightInk">AI, VBA &amp; Sheets Automation:</strong> Automated recurring reports, anomaly checks, data syncs, and summaries using VBA macros, Google Sheets Automation (Apps Script), and Claude (AI), reducing manual reporting turnaround.</li>
-                                <li><strong class="text-inkDark dark:text-nightInk">Warehouse, Inventory &amp; Stakeholder Insights:</strong> Managed warehouse fulfillment tracking and monitored daily stock levels in ShipBob to prevent stockouts/overstocks, delivering concise PowerPoint and Word briefings to marketing, logistics, and leadership teams.</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="relative reveal">
-                        <span class="absolute -left-[35px] sm:-left-[47px] top-6 w-4 h-4 rounded-full bg-forestDeep dark:bg-sageEmerald ring-4 ring-forestSoft dark:ring-pineObsidian shadow-md"></span>
-                        <div class="silk-card rounded-2xl p-6 sm:p-8">
-                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-                                <div>
-                                    <h3 class="font-display font-bold text-xl text-inkDark dark:text-nightInk">MIS Associate</h3>
-                                    <p class="text-sm font-semibold text-forestDeep dark:text-champagneBronze">Optum (UnitedHealth Group) &mdash; Hyderabad</p>
-                                </div>
-                                <span class="inline-flex items-center px-3 py-1 rounded-full bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/30 text-xs font-semibold text-forestDeep dark:text-sageEmerald self-start">
-                                    Aug 2020 &ndash; Dec 2024
-                                </span>
-                            </div>
-                            <ul class="space-y-2.5 text-sm text-inkMuted dark:text-nightMuted leading-relaxed list-disc pl-5 marker:text-forestDeep dark:marker:text-sageEmerald">
-                                <li><strong class="text-inkDark dark:text-nightInk">Monthly Scorecards:</strong> Consolidated target, error, and quality metrics across operational teams to design and publish monthly performance scorecards.</li>
-                                <li><strong class="text-inkDark dark:text-nightInk">Inventory &amp; Queue Upload:</strong> Uploaded and tracked daily work inventory across systems to ensure accurate allocation and SLA adherence.</li>
-                                <li><strong class="text-inkDark dark:text-nightInk">MIS Reporting &amp; Databases:</strong> Built daily/weekly/monthly Excel and Power BI reports while maintaining clean, high-integrity databases to spot trends and quality gaps.</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="relative reveal">
-                        <span class="absolute -left-[35px] sm:-left-[47px] top-6 w-4 h-4 rounded-full bg-bronze dark:bg-champagneBronze ring-4 ring-bronzeSoft dark:ring-pineObsidian shadow-md"></span>
-                        <div class="silk-card rounded-2xl p-6 sm:p-8">
-                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-                                <div>
-                                    <h3 class="font-display font-bold text-xl text-inkDark dark:text-nightInk">Sales Coordinator</h3>
-                                    <p class="text-sm font-semibold text-forestDeep dark:text-champagneBronze">Global Services &mdash; Hyderabad</p>
-                                </div>
-                                <span class="inline-flex items-center px-3 py-1 rounded-full bg-bronzeSoft dark:bg-pineObsidian border border-bronzeBorder dark:border-champagneBronze/30 text-xs font-semibold text-bronze dark:text-champagneBronze self-start">
-                                    Jan 2019 &ndash; Jul 2020
-                                </span>
-                            </div>
-                            <ul class="space-y-2.5 text-sm text-inkMuted dark:text-nightMuted leading-relaxed list-disc pl-5 marker:text-bronze dark:marker:text-champagneBronze">
-                                <li><strong class="text-inkDark dark:text-nightInk">Operations &amp; Data Tracking:</strong> Managed client quotations, tracked PO statuses, and maintained customer/product databases in Excel for a life-science distributor.</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="relative reveal">
-                        <span class="absolute -left-[35px] sm:-left-[47px] top-6 w-4 h-4 rounded-full bg-bronzeLight dark:bg-champagneBronze ring-4 ring-bronzeSoft dark:ring-pineObsidian shadow-md"></span>
-                        <div class="silk-card rounded-2xl p-6 sm:p-8">
-                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
-                                <div>
-                                    <h3 class="font-display font-bold text-xl text-inkDark dark:text-nightInk">Analytical Research Foundations</h3>
-                                    <p class="text-sm font-semibold text-forestDeep dark:text-champagneBronze">M. Pharmacy &amp; B. Pharmacy</p>
-                                </div>
-                                <span class="inline-flex items-center px-3 py-1 rounded-full bg-bronzeSoft dark:bg-pineObsidian border border-bronzeBorder dark:border-champagneBronze/30 text-xs font-semibold text-bronze dark:text-champagneBronze self-start">
-                                    2010 &ndash; 2016
-                                </span>
-                            </div>
-                            <p class="text-sm text-inkMuted dark:text-nightMuted leading-relaxed">
-                                M. Pharmacy (Analysis) 88% (2016), B. Pharmacy 70% (2014), 1st &amp; 2nd Prize winner, and 5 research papers published/presented (including 67th IPC).
-                            </p>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==========================================
-             5. FILTERABLE CORE SKILLS & TOOLS
-             ========================================== -->
-        <section id="skills" class="py-20 sm:py-24 bg-alabasterCanvas dark:bg-pineObsidian border-b border-stoneBorder dark:border-sageEmerald/15">
-            <div class="max-w-5xl mx-auto px-5 sm:px-8">
-                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
-                    <div>
-                        <p class="text-xs font-bold uppercase tracking-widest text-bronze dark:text-champagneBronze mb-2">Capabilities</p>
-                        <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-inkDark dark:text-nightInk">Core Skills &amp; Tools</h2>
-                    </div>
-
-                    <div class="silk-card flex flex-wrap gap-1.5 p-1.5 rounded-2xl no-print" role="group" aria-label="Filter Skills">
-                        <button type="button" onclick="filterSkills('all', this)" class="tactile-btn skill-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold ombre-btn-bg text-pureWhite"><span>All</span></button>
-                        <button type="button" onclick="filterSkills('bi', this)" class="tactile-btn skill-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold text-inkMuted dark:text-nightMuted"><span>BI &amp; Visualization</span></button>
-                        <button type="button" onclick="filterSkills('auto', this)" class="tactile-btn skill-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold text-inkMuted dark:text-nightMuted"><span>Automation &amp; AI</span></button>
-                        <button type="button" onclick="filterSkills('data', this)" class="tactile-btn skill-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold text-inkMuted dark:text-nightMuted"><span>Data &amp; Analytics</span></button>
-                        <button type="button" onclick="filterSkills('domain', this)" class="tactile-btn skill-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold text-inkMuted dark:text-nightMuted"><span>Tools &amp; Domain</span></button>
-                    </div>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
-                    <div class="skill-card silk-card p-6 sm:p-7 rounded-2xl" data-cat="bi">
-                        <h3 class="font-display font-bold text-lg text-inkDark dark:text-nightInk mb-4 flex items-center gap-2.5">
-                            <span class="w-2.5 h-2.5 rounded-full ombre-btn-bg"></span>
-                            <span>BI &amp; Visualization</span>
-                        </h3>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-3 py-1.5 rounded-lg bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/25 text-xs font-semibold text-forestDeep dark:text-sageEmerald">Power BI</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/25 text-xs font-semibold text-forestDeep dark:text-sageEmerald">DAX</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/25 text-xs font-semibold text-forestDeep dark:text-sageEmerald">Power Query</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-bronzeSoft dark:bg-pineObsidian border border-bronzeBorder dark:border-champagneBronze/25 text-xs font-semibold text-bronze dark:text-champagneBronze">Interactive Dashboards</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-bronzeSoft dark:bg-pineObsidian border border-bronzeBorder dark:border-champagneBronze/25 text-xs font-semibold text-bronze dark:text-champagneBronze">Monthly Scorecards</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-card silk-card p-6 sm:p-7 rounded-2xl" data-cat="auto">
-                        <h3 class="font-display font-bold text-lg text-inkDark dark:text-nightInk mb-4 flex items-center gap-2.5">
-                            <span class="w-2.5 h-2.5 rounded-full bg-bronze dark:bg-champagneBronze"></span>
-                            <span>Automation &amp; AI</span>
-                        </h3>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-3 py-1.5 rounded-lg bg-bronzeSoft dark:bg-pineObsidian border border-bronzeBorder dark:border-champagneBronze/25 text-xs font-semibold text-bronze dark:text-champagneBronze">VBA Macros</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-bronzeSoft dark:bg-pineObsidian border border-bronzeBorder dark:border-champagneBronze/25 ring-1 ring-bronze/45 dark:ring-champagneBronze/45 text-xs font-semibold text-bronze dark:text-champagneBronze">Google Sheets Automation (Apps Script)</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/25 text-xs font-semibold text-forestDeep dark:text-sageEmerald">AI Report Automation (Claude)</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/25 text-xs font-semibold text-forestDeep dark:text-sageEmerald">Advanced Excel (Pivot, VLOOKUP, XLOOKUP)</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-card silk-card p-6 sm:p-7 rounded-2xl" data-cat="data">
-                        <h3 class="font-display font-bold text-lg text-inkDark dark:text-nightInk mb-4 flex items-center gap-2.5">
-                            <span class="w-2.5 h-2.5 rounded-full bg-forestDeep dark:bg-sageEmerald"></span>
-                            <span>Data &amp; Analytics</span>
-                        </h3>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-3 py-1.5 rounded-lg bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/25 text-xs font-semibold text-forestDeep dark:text-sageEmerald">SQL</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-bronzeSoft dark:bg-pineObsidian border border-bronzeBorder dark:border-champagneBronze/25 ring-1 ring-bronze/45 dark:ring-champagneBronze/45 text-xs font-semibold text-bronze dark:text-champagneBronze">Google Analytics (GA4)</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/25 ring-1 ring-forestDeep/35 dark:ring-sageEmerald/40 text-xs font-semibold text-forestDeep dark:text-sageEmerald">Warehouse Management</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/25 text-xs font-semibold text-forestDeep dark:text-sageEmerald">Data Cleaning &amp; ETL</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/25 text-xs font-semibold text-forestDeep dark:text-sageEmerald">Inventory &amp; Queue Analysis</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-bronzeSoft dark:bg-pineObsidian border border-bronzeBorder dark:border-champagneBronze/25 text-xs font-semibold text-bronze dark:text-champagneBronze">Error &amp; KPI Tracking</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-card silk-card p-6 sm:p-7 rounded-2xl" data-cat="domain">
-                        <h3 class="font-display font-bold text-lg text-inkDark dark:text-nightInk mb-4 flex items-center gap-2.5">
-                            <span class="w-2.5 h-2.5 rounded-full bg-forestMid dark:bg-champagneBronze"></span>
-                            <span>Tools &amp; Domain</span>
-                        </h3>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-3 py-1.5 rounded-lg bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/25 text-xs font-semibold text-forestDeep dark:text-sageEmerald">MS Office (Word, PowerPoint)</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-bronzeSoft dark:bg-pineObsidian border border-bronzeBorder dark:border-champagneBronze/25 ring-1 ring-bronze/45 dark:ring-champagneBronze/45 text-xs font-semibold text-bronze dark:text-champagneBronze">ShipBob (WMS)</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/25 ring-1 ring-forestDeep/35 dark:ring-sageEmerald/40 text-xs font-semibold text-forestDeep dark:text-sageEmerald">Google Sheets</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-bronzeSoft dark:bg-pineObsidian border border-bronzeBorder dark:border-champagneBronze/25 text-xs font-semibold text-bronze dark:text-champagneBronze">Amazon</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-bronzeSoft dark:bg-pineObsidian border border-bronzeBorder dark:border-champagneBronze/25 text-xs font-semibold text-bronze dark:text-champagneBronze">Shopify</span>
-                            <span class="px-3 py-1.5 rounded-lg bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/25 text-xs font-semibold text-forestDeep dark:text-sageEmerald">Stakeholder Reporting</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==========================================
-             6. EDUCATION, RESEARCH & PROFILE
-             ========================================== -->
-        <section id="education" class="py-20 sm:py-24 bg-pureWhite dark:bg-pineObsidian border-b border-stoneBorder dark:border-sageEmerald/15">
-            <div class="max-w-5xl mx-auto px-5 sm:px-8">
-                <div class="mb-12 reveal">
-                    <p class="text-xs font-bold uppercase tracking-widest text-bronze dark:text-champagneBronze mb-2">Background</p>
-                    <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-inkDark dark:text-nightInk">Education, Research &amp; Profile</h2>
-                </div>
-
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 reveal">
-                    <div class="silk-card p-6 sm:p-8 rounded-2xl space-y-5">
-                        <h3 class="font-display font-bold text-lg text-forestDeep dark:text-sageEmerald">Academic Qualifications &amp; Research</h3>
-                        <ul class="space-y-3.5 text-sm text-inkMuted dark:text-nightMuted">
-                            <li class="flex justify-between gap-4 border-b border-stoneBorder dark:border-sageEmerald/15 pb-3">
-                                <div>
-                                    <p class="font-semibold text-inkDark dark:text-nightInk">M. Pharmacy (Analysis)</p>
-                                    <p class="text-xs">Nirmala College of Pharmacy (2016)</p>
-                                </div>
-                                <span class="font-display font-bold text-forestDeep dark:text-champagneBronze shrink-0">88%</span>
-                            </li>
-                            <li class="flex justify-between gap-4 border-b border-stoneBorder dark:border-sageEmerald/15 pb-3">
-                                <div>
-                                    <p class="font-semibold text-inkDark dark:text-nightInk">B. Pharmacy</p>
-                                    <p class="text-xs">Bapatla College of Pharmacy (2014)</p>
-                                </div>
-                                <span class="font-display font-bold text-inkDark dark:text-nightInk shrink-0">70%</span>
-                            </li>
-                            <li class="flex justify-between gap-4 border-b border-stoneBorder dark:border-sageEmerald/15 pb-3">
-                                <div>
-                                    <p class="font-semibold text-inkDark dark:text-nightInk">Intermediate &amp; S.S.C.</p>
-                                    <p class="text-xs">Vijayawada (2010, 2008)</p>
-                                </div>
-                                <span class="font-display font-bold text-inkDark dark:text-nightInk shrink-0">75.9% / 68%</span>
-                            </li>
-                            <li class="pt-1">
-                                <p class="font-semibold text-inkDark dark:text-nightInk mb-1">Awards &amp; Research</p>
-                                <p class="text-xs leading-relaxed">1st &amp; 2nd Prize winner; 5 papers published &amp; presented (including 67th IPC).</p>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="silk-card p-6 sm:p-8 rounded-2xl flex flex-col justify-between space-y-6">
-                        <div class="space-y-5">
-                            <div>
-                                <h3 class="font-display font-bold text-lg text-forestDeep dark:text-sageEmerald mb-2.5">Core Strengths</h3>
-                                <p class="text-sm text-inkMuted dark:text-nightMuted leading-relaxed">
-                                    Analytical problem-solving, attention to detail, fast learner, collaborative team player, and adaptable across business domains.
-                                </p>
-                            </div>
-                            <div>
-                                <h3 class="font-display font-bold text-lg text-forestDeep dark:text-sageEmerald mb-2.5">Hobbies &amp; Interests</h3>
-                                <p class="text-sm text-inkMuted dark:text-nightMuted leading-relaxed">
-                                    Playing shuttle (badminton), art &amp; craft, and learning new tools &amp; technologies.
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="pt-5 border-t border-stoneBorder dark:border-sageEmerald/15 flex flex-wrap items-center justify-between gap-3 text-sm">
-                            <span class="text-inkMuted dark:text-nightMuted">DOB: <strong class="text-inkDark dark:text-nightInk font-semibold">04 Jan 1993</strong></span>
-                            <span class="text-inkMuted dark:text-nightMuted">Languages: <strong class="text-inkDark dark:text-nightInk font-semibold">English, Telugu, Hindi</strong></span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==========================================
-             7. FOREST-TO-BRONZE CONTACT BANNER
-             ========================================== -->
-        <section id="contact" class="py-16 sm:py-22 bg-alabasterCanvas dark:bg-pineObsidian">
-            <div class="max-w-5xl mx-auto px-5 sm:px-8">
-                <div class="reveal rounded-3xl ombre-contact-banner p-8 sm:p-12 text-pureWhite shadow-2xl border border-bronzeBorder/25 dark:border-champagneBronze/30">
-                    <div class="max-w-2xl mb-8">
-                        <p class="text-xs font-bold uppercase tracking-widest text-bronzeSoft dark:text-champagneBronze mb-2">Get in Touch</p>
-                        <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-pureWhite">Let&rsquo;s Connect</h2>
-                        <p class="text-sm sm:text-base text-pureWhite/90 mt-2">
-                            Available for Data Analyst, Business Intelligence, Power BI, and Reporting Automation opportunities.
-                        </p>
-                    </div>
-
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                        <div class="p-5 rounded-2xl bg-pureWhite/12 backdrop-blur-sm border border-pureWhite/20 flex flex-col justify-between gap-4">
-                            <div class="min-w-0">
-                                <p class="text-[11px] font-bold uppercase tracking-wider text-bronzeSoft mb-1">Email</p>
-                                <a href="mailto:pillalavanya04@gmail.com" class="font-display font-bold text-sm sm:text-base text-pureWhite hover:underline break-all">
-                                    pillalavanya04@gmail.com
-                                </a>
-                            </div>
-                            <button type="button" onclick="copyToClipboard('pillalavanya04@gmail.com', 'Email copied to clipboard!')" class="tactile-btn self-start px-3.5 py-1.5 rounded-xl bg-pureWhite text-forestDeep text-xs font-bold no-print">
-                                <span>Copy Email</span>
-                            </button>
-                        </div>
-
-                        <div class="p-5 rounded-2xl bg-pureWhite/12 backdrop-blur-sm border border-pureWhite/20 flex flex-col justify-between gap-4">
-                            <div>
-                                <p class="text-[11px] font-bold uppercase tracking-wider text-bronzeSoft mb-1">Phone</p>
-                                <a href="tel:+919985485301" class="font-display font-bold text-sm sm:text-base text-pureWhite hover:underline">
-                                    +91 9985485301
-                                </a>
-                            </div>
-                            <button type="button" onclick="copyToClipboard('+91 9985485301', 'Phone number copied to clipboard!')" class="tactile-btn self-start px-3.5 py-1.5 rounded-xl bg-pureWhite text-forestDeep text-xs font-bold no-print">
-                                <span>Copy Phone</span>
-                            </button>
-                        </div>
-
-                        <div class="p-5 rounded-2xl bg-pureWhite/12 backdrop-blur-sm border border-pureWhite/20 flex flex-col justify-between gap-4">
-                            <div>
-                                <p class="text-[11px] font-bold uppercase tracking-wider text-bronzeSoft mb-1">Location</p>
-                                <p class="font-display font-bold text-sm sm:text-base text-pureWhite">Hyderabad, Telangana</p>
-                                <p class="text-xs text-pureWhite/85 mt-0.5">India</p>
-                            </div>
-                            <button type="button" onclick="window.print()" class="tactile-btn self-start px-3.5 py-1.5 rounded-xl bg-pureWhite text-forestDeep text-xs font-bold no-print">
-                                <span>Print / Save PDF</span>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="bg-pureWhite dark:bg-pineObsidian border-t border-stoneBorder dark:border-sageEmerald/15 py-8">
-        <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-inkMuted dark:text-nightMuted">
-            <p><strong class="font-display font-bold text-forestDeep dark:text-sageEmerald">Lavanya Pothina</strong> &bull; Data Analyst Portfolio &bull; 5+ Years Transforming Data into Actionable Insights</p>
-            <p>&copy; <span id="year"></span> All rights reserved.</p>
-        </div>
-    </footer>
-
-    <!-- Floating Toast Notification -->
-    <div id="copy-toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 z-50 px-5 py-3 rounded-2xl ombre-btn-bg text-pureWhite text-xs font-bold shadow-xl flex items-center gap-2 no-print">
-        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
-        <span id="copy-toast-text">Copied to clipboard!</span>
+      <div data-hero data-reveal style="--d:400ms" class="mt-9 flex flex-wrap items-center gap-3">
+        <a href="#work" data-magnetic class="group inline-flex items-center gap-3 rounded-full bg-paper px-7 py-4 font-semibold text-ink transition hover:bg-lime">
+          View selected work <svg class="size-4 transition-transform duration-500 group-hover:rotate-45"><use href="#i-ne"/></svg>
+        </a>
+        <a href="Lavanya_Pothina_Data_Analyst_Resume.pdf" download data-magnetic class="inline-flex items-center gap-3 rounded-full border border-white/30 px-7 py-4 font-semibold text-paper transition hover:border-lime hover:bg-lime hover:text-ink">
+          <svg class="size-4"><use href="#i-dl"/></svg> Download resume
+        </a>
+      </div>
     </div>
 
-    <!-- Case Study Modal -->
-    <div id="case-study-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-inkDark/60 backdrop-blur-sm p-4 sm:p-6 no-print" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-        <div class="relative w-full max-w-2xl rounded-3xl bg-pureWhite dark:bg-forestSlate border border-stoneBorder dark:border-sageEmerald/30 shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
-            <div class="px-6 py-4 border-b border-stoneBorder dark:border-sageEmerald/20 flex items-center justify-between gap-4 bg-alabasterCanvas dark:bg-pineObsidian">
-                <div class="min-w-0">
-                    <p id="modal-org" class="text-xs font-bold text-bronze dark:text-champagneBronze uppercase tracking-wider truncate"></p>
-                    <h3 id="modal-title" class="font-display font-bold text-lg text-inkDark dark:text-nightInk truncate"></h3>
-                </div>
-                <button type="button" onclick="closeCaseStudy()" aria-label="Close Case Study Modal" class="tactile-btn p-2 rounded-xl border border-stoneBorder dark:border-sageEmerald/25 bg-pureWhite dark:bg-forestSlate text-forestDeep dark:text-sageEmerald">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-                </button>
-            </div>
-            <div class="p-6 overflow-y-auto space-y-5">
-                <div id="modal-svg" class="rounded-2xl overflow-hidden border border-stoneBorder dark:border-sageEmerald/20 bg-alabasterCanvas h-56 sm:h-64"></div>
-                <div class="space-y-4">
-                    <div>
-                        <h4 class="text-xs font-bold uppercase tracking-wider text-forestDeep dark:text-sageEmerald mb-1">Challenge &amp; Solution</h4>
-                        <p id="modal-challenge" class="text-sm text-inkMuted dark:text-nightMuted leading-relaxed"></p>
-                    </div>
-                    <div>
-                        <h4 class="text-xs font-bold uppercase tracking-wider text-bronze dark:text-champagneBronze mb-1">Business Impact</h4>
-                        <p id="modal-impact" class="text-sm text-inkMuted dark:text-nightMuted leading-relaxed"></p>
-                    </div>
-                    <div>
-                        <h4 class="text-xs font-bold uppercase tracking-wider text-inkMuted/80 dark:text-nightMuted/80 mb-2">Tools &amp; Technologies</h4>
-                        <div id="modal-tools" class="flex flex-wrap gap-1.5"></div>
-                    </div>
-                </div>
-            </div>
+    <!-- Collage of illustrative "dashboard cards" -->
+    <div class="relative mx-auto mt-6 h-[440px] w-full max-w-[520px] sm:h-[520px] lg:col-span-5 lg:mt-0" aria-hidden="true" data-hero data-reveal style="--d:300ms">
+      <svg class="absolute -right-2 top-0 size-32 animate-spin-slow text-lime sm:size-40"><use href="#st-burst"/></svg>
+      <svg class="absolute left-[44%] top-[52%] size-12 animate-wiggle text-paper"><use href="#st-spark"/></svg>
+      <svg class="absolute bottom-[6%] left-[-2%] size-16 animate-spin-rev text-lime"><use href="#st-flower"/></svg>
+
+      <!-- card A : bars -->
+      <div class="float-card absolute left-0 top-[3%] w-[57%] [rotate:-7deg]" style="translate: calc(var(--mx,0)*16px) calc(var(--my,0)*12px)">
+        <div class="animate-float rounded-[1.6rem] bg-paper p-4 text-ink shadow-[0_30px_60px_-30px_rgba(0,0,0,.8)] sm:p-5">
+          <p class="font-mono text-[11px] uppercase tracking-wider text-mute">Sales trend</p>
+          <svg viewBox="0 0 200 110" class="mt-3 w-full">
+            <rect class="bar fill-ink" style="--k:0" x="0" y="60" width="22" height="50" rx="6"/>
+            <rect class="bar fill-ink" style="--k:1" x="29" y="40" width="22" height="70" rx="6"/>
+            <rect class="bar fill-ink" style="--k:2" x="58" y="68" width="22" height="42" rx="6"/>
+            <rect class="bar fill-ink" style="--k:3" x="87" y="24" width="22" height="86" rx="6"/>
+            <rect class="bar fill-ink" style="--k:4" x="116" y="46" width="22" height="64" rx="6"/>
+            <rect class="bar fill-lime stroke-ink" stroke-width="2" style="--k:5" x="145" y="8" width="22" height="102" rx="6"/>
+            <rect class="bar fill-ink" style="--k:6" x="174" y="32" width="22" height="78" rx="6"/>
+          </svg>
         </div>
+      </div>
+
+      <!-- card B : line -->
+      <div class="float-card absolute right-0 top-[27%] w-[54%] [rotate:6deg]" style="translate: calc(var(--mx,0)*-22px) calc(var(--my,0)*14px)">
+        <div class="animate-float-b rounded-[1.6rem] bg-lime p-4 text-ink shadow-[0_30px_60px_-30px_rgba(0,0,0,.8)] sm:p-5">
+          <p class="font-mono text-[11px] uppercase tracking-wider text-ink/70">Conversion funnel</p>
+          <svg viewBox="0 0 200 100" class="mt-3 w-full overflow-visible" fill="none">
+            <path class="draw" pathLength="1" d="M4 84 C30 80 40 50 66 56 S112 88 136 52 S176 14 196 18" stroke="#0E0E0C" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="196" cy="18" r="7" fill="#0E0E0C"/>
+            <circle cx="66" cy="56" r="5" fill="#C8FF3D" stroke="#0E0E0C" stroke-width="3"/>
+            <circle cx="136" cy="52" r="5" fill="#C8FF3D" stroke="#0E0E0C" stroke-width="3"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- card C : donut -->
+      <div class="float-card absolute bottom-[3%] left-[14%] w-[50%] [rotate:-3deg]" style="translate: calc(var(--mx,0)*12px) calc(var(--my,0)*-14px)">
+        <div class="animate-float rounded-[1.6rem] bg-ink-2 p-4 text-paper shadow-[0_30px_60px_-30px_rgba(0,0,0,.9)] ring-1 ring-white/15 sm:p-5">
+          <p class="font-mono text-[11px] uppercase tracking-wider text-paper/60">Inventory health</p>
+          <div class="mt-3 flex items-center gap-4">
+            <svg viewBox="0 0 42 42" class="size-20 -rotate-90">
+              <circle cx="21" cy="21" r="15.9155" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="6"/>
+              <circle class="seg" style="--len:58" cx="21" cy="21" r="15.9155" fill="none" stroke="#C8FF3D" stroke-width="6" pathLength="100"/>
+              <circle class="seg" style="--len:26" cx="21" cy="21" r="15.9155" fill="none" stroke="#F3F2EC" stroke-width="6" pathLength="100" stroke-dashoffset="-60"/>
+            </svg>
+            <ul class="space-y-2 font-mono text-[11px] text-paper/70"><li class="flex items-center gap-2"><i class="size-2 rounded-full bg-lime"></i>In stock</li><li class="flex items-center gap-2"><i class="size-2 rounded-full bg-paper"></i>Low</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- rotating availability badge -->
+      <a href="#contact" class="group absolute -bottom-2 right-0 grid size-32 place-items-center rounded-full bg-paper text-ink sm:size-40" tabindex="-1" aria-hidden="true">
+        <svg viewBox="0 0 200 200" class="absolute inset-0 animate-spin-slow">
+          <defs><path id="badge-circle" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
+          <text class="badge-text"><textPath href="#badge-circle" textLength="445" lengthAdjust="spacing">AVAILABLE FOR DATA ANALYST ROLES • HYDERABAD, IN • </textPath></text>
+        </svg>
+        <span class="grid size-14 place-items-center rounded-full bg-ink text-lime transition-transform duration-500 group-hover:-rotate-45 sm:size-16"><svg class="size-6"><use href="#i-right"/></svg></span>
+      </a>
+      <p class="absolute -bottom-6 left-0 font-mono text-[10px] uppercase tracking-widest text-paper/40">Illustrative preview</p>
+    </div>
+  </div>
+
+  <div class="absolute bottom-7 left-5 hidden items-center gap-3 font-mono text-xs uppercase tracking-widest text-paper/55 sm:left-8 sm:flex">
+    <span class="relative h-10 w-px overflow-hidden bg-white/20"><span class="absolute inset-x-0 top-0 h-4 animate-[scrolldot_1.8s_ease-in-out_infinite] bg-lime"></span></span> Scroll
+  </div>
+</section>
+
+<!-- ============ MARQUEE BAND ============ -->
+<div class="marquee-wrap relative z-10 -mt-7 overflow-x-clip pb-10 pt-4" aria-hidden="true">
+  <div data-marquee data-speed="70" class="-rotate-2 bg-lime py-4 text-ink shadow-[0_20px_50px_-30px_rgba(14,14,12,.6)] sm:py-5">
+    <div class="marquee-track" id="track"></div>
+  </div>
+</div>
+
+<!-- ============================================================
+     STATEMENT + NUMBERS
+     ============================================================ -->
+<section id="about" class="relative bg-paper py-20 sm:py-28">
+  <div class="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
+    <p class="font-mono text-xs uppercase tracking-[.18em] text-mute" data-reveal>(01) About</p>
+    <p data-scrub class="mt-6 max-w-[48rem] font-serif text-[clamp(1.3rem,2.4vw,2rem)] font-normal leading-[1.5] tracking-normal">
+      I&rsquo;m a data analyst with 5+ years of experience across e-commerce, warehouse and healthcare operations. I clean up scattered data, build <mark>Power BI</mark> dashboards that answer real questions, and use <mark>SQL</mark>, <mark>GA4</mark> and <mark>automation</mark> so teams spend less time on reports and more time on decisions.
+    </p>
+
+    <dl class="mt-16 grid grid-cols-2 gap-x-6 gap-y-10 border-t border-ink/15 pt-10 lg:grid-cols-4">
+      <div data-reveal><dt class="font-mono text-xs uppercase tracking-[.16em] text-mute">Experience</dt><dd class="mt-3 font-display text-[clamp(3rem,7vw,5.5rem)] font-extrabold leading-none tracking-[-0.04em]"><span data-count="5" data-suffix="+">5+</span></dd><p class="mt-2 text-sm text-mute">years in data &amp; reporting</p></div>
+      <div data-reveal style="--d:100ms"><dt class="font-mono text-xs uppercase tracking-[.16em] text-mute">Case studies</dt><dd class="mt-3 font-display text-[clamp(3rem,7vw,5.5rem)] font-extrabold leading-none tracking-[-0.04em]"><span data-count="6">6</span></dd><p class="mt-2 text-sm text-mute">BI, automation &amp; operations</p></div>
+      <div data-reveal style="--d:200ms"><dt class="font-mono text-xs uppercase tracking-[.16em] text-mute">M. Pharmacy</dt><dd class="mt-3 font-display text-[clamp(3rem,7vw,5.5rem)] font-extrabold leading-none tracking-[-0.04em]"><span data-count="88" data-suffix="%">88%</span></dd><p class="mt-2 text-sm text-mute">specialising in Analysis</p></div>
+      <div data-reveal style="--d:300ms"><dt class="font-mono text-xs uppercase tracking-[.16em] text-mute">Research</dt><dd class="mt-3 font-display text-[clamp(3rem,7vw,5.5rem)] font-extrabold leading-none tracking-[-0.04em]"><span data-count="5">5</span></dd><p class="mt-2 text-sm text-mute">papers, incl. the 67th IPC</p></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============================================================
+     SELECTED WORK
+     ============================================================ -->
+<section id="work" data-nav class="relative bg-paper pb-24 pt-8 sm:pb-32">
+  <div class="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
+    <div class="flex flex-wrap items-end justify-between gap-6">
+      <div>
+        <p class="font-mono text-xs uppercase tracking-[.18em] text-mute" data-reveal>(02) Selected work</p>
+        <h2 data-split class="mt-5 font-display text-[clamp(2.8rem,8.4vw,7.4rem)] font-extrabold uppercase leading-[.88] tracking-[-0.03em]">Case<br><span class="rounded-[.12em] bg-lime px-[.1em]">studies.</span></h2>
+      </div>
+      <p class="max-w-sm text-lg text-mute" data-reveal>Six pieces of work from my roles. Tap any card to read the challenge and what changed.</p>
     </div>
 
-    <script>
-        // ==========================================
-        // 1. PORTFOLIO CARDS DATA (6 SHOWCASE ITEMS)
-        // ==========================================
-        const portfolioCards = [
-            {
-                badge: 'BI 01',
-                org: 'ICP Solutions • Power BI & GA4',
-                title: 'Multi-Channel E-Commerce & GA4 Funnel',
-                challenge: 'Amazon, Shopify, and GA4 web behavior datasets lived in separate silos, delaying campaign ROI and conversion funnel evaluations.',
-                impact: 'Unified ETL models in Power Query and SQL with DAX funnel measures, enabling weekly marketing optimization across channels.',
-                tools: ['Power BI', 'DAX', 'Power Query', 'Google Analytics (GA4)', 'SQL'],
-                svg: `<svg viewBox="0 0 320 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="320" height="220" fill="#EDF3F0"/>
-                    <rect x="18" y="18" width="284" height="184" rx="14" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="1.5"/>
-                    <rect x="44" y="42" width="232" height="26" rx="8" fill="#1B4332"/>
-                    <rect x="68" y="78" width="184" height="26" rx="8" fill="#2D6A4F"/>
-                    <rect x="96" y="114" width="128" height="26" rx="8" fill="#9A6B2F"/>
-                    <rect x="122" y="150" width="76" height="26" rx="8" fill="#B07D3A"/>
-                    <text x="160" y="59" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">GA4 Sessions</text>
-                    <text x="160" y="95" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Product Views</text>
-                    <text x="160" y="131" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Add to Cart</text>
-                    <text x="160" y="167" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Orders</text>
-                </svg>`
-            },
-            {
-                badge: 'AI 02',
-                org: 'ICP Solutions • Automation',
-                title: 'AI, VBA & Apps Script Automation Engine',
-                challenge: 'Recurring reporting, anomaly checks, data syncs, and executive briefings required hours of manual spreadsheet formatting every week.',
-                impact: 'Automated end-to-end workflows using VBA macros, Google Sheets Automation (Apps Script), and Claude AI summarization prompts to refresh data, flag outliers, and deliver concise briefings faster.',
-                tools: ['Google Sheets Automation (Apps Script)', 'VBA Macros', 'Claude AI', 'Google Sheets', 'Advanced Excel'],
-                svg: `<svg viewBox="0 0 320 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="320" height="220" fill="#F8F2E8"/>
-                    <rect x="18" y="18" width="284" height="184" rx="14" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="1.5"/>
-                    <rect x="28" y="84" width="74" height="52" rx="10" fill="#EDF3F0" stroke="#1B4332" stroke-width="1.5"/>
-                    <rect x="116" y="64" width="88" height="92" rx="12" fill="#1B4332"/>
-                    <rect x="218" y="84" width="74" height="52" rx="10" fill="#F8F2E8" stroke="#9A6B2F" stroke-width="1.5"/>
-                    <line x1="102" y1="110" x2="116" y2="110" stroke="#1B4332" stroke-width="2.5"/>
-                    <line x1="204" y1="110" x2="218" y2="110" stroke="#9A6B2F" stroke-width="2.5"/>
-                    <text x="65" y="106" font-size="9" font-weight="700" fill="#1A2420" text-anchor="middle">Sheets /</text>
-                    <text x="65" y="119" font-size="9" font-weight="700" fill="#1A2420" text-anchor="middle">Data</text>
-                    <text x="160" y="96" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">Apps Script</text>
-                    <text x="160" y="112" font-size="9" font-weight="700" fill="#F8F2E8" text-anchor="middle">+ VBA +</text>
-                    <text x="160" y="128" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">Claude</text>
-                    <text x="255" y="114" font-size="9.5" font-weight="700" fill="#1A2420" text-anchor="middle">Briefing</text>
-                </svg>`
-            },
-            {
-                badge: 'WMS 03',
-                org: 'ICP Solutions • Warehouse & WMS',
-                title: 'Warehouse Management & ShipBob Radar',
-                challenge: 'Rapid SKU velocity across warehouse fulfillment centers increased risks of surprise stockouts on top sellers and overstocks on slow movers.',
-                impact: 'Managed warehouse fulfillment operations, daily stock levels, SKU cover days, and stockout/overstock alerts using ShipBob (WMS) and Google Sheets.',
-                tools: ['Warehouse Management', 'ShipBob (WMS)', 'Google Sheets', 'Power Query', 'Amazon', 'Shopify'],
-                svg: `<svg viewBox="0 0 320 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="320" height="220" fill="#F7F6F2"/>
-                    <rect x="18" y="18" width="284" height="184" rx="14" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="1.5"/>
-                    <text x="36" y="48" font-size="11" font-weight="700" fill="#1A2420">ShipBob SKU Cover Days</text>
-                    <rect x="36" y="68" width="248" height="16" rx="8" fill="#E4E0D8"/>
-                    <rect x="36" y="68" width="206" height="16" rx="8" fill="#1B4332"/>
-                    <rect x="36" y="98" width="248" height="16" rx="8" fill="#E4E0D8"/>
-                    <rect x="36" y="98" width="142" height="16" rx="8" fill="#9A6B2F"/>
-                    <rect x="36" y="128" width="248" height="16" rx="8" fill="#E4E0D8"/>
-                    <rect x="36" y="128" width="84" height="16" rx="8" fill="#B07D3A"/>
-                    <rect x="36" y="158" width="248" height="16" rx="8" fill="#E4E0D8"/>
-                    <rect x="36" y="158" width="228" height="16" rx="8" fill="#2D6A4F"/>
-                </svg>`
-            },
-            {
-                badge: 'MIS 04',
-                org: 'Optum • UnitedHealth Group',
-                title: 'Healthcare Operations Monthly Scorecard',
-                challenge: 'Operational leadership needed a standardized way to compare target attainment, quality accuracy, and error rates across healthcare teams.',
-                impact: 'Consolidated KPIs into clean monthly scorecards published consistently across teams from Aug 2020 through Dec 2024.',
-                tools: ['Power BI', 'Excel', 'KPI Tracking', 'Stakeholder Reporting'],
-                svg: `<svg viewBox="0 0 320 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="320" height="220" fill="#F8F2E8"/>
-                    <rect x="18" y="18" width="284" height="184" rx="14" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="1.5"/>
-                    <rect x="36" y="40" width="116" height="62" rx="10" fill="#EDF3F0"/>
-                    <rect x="168" y="40" width="116" height="62" rx="10" fill="#F8F2E8"/>
-                    <rect x="36" y="118" width="116" height="62" rx="10" fill="#F8F2E8"/>
-                    <rect x="168" y="118" width="116" height="62" rx="10" fill="#EDF3F0"/>
-                    <text x="94" y="70" font-size="16" font-weight="800" fill="#1B4332" text-anchor="middle">KPI</text>
-                    <text x="94" y="88" font-size="9" font-weight="600" fill="#4A5550" text-anchor="middle">Target vs Actual</text>
-                    <text x="226" y="70" font-size="16" font-weight="800" fill="#9A6B2F" text-anchor="middle">QA</text>
-                    <text x="226" y="88" font-size="9" font-weight="600" fill="#4A5550" text-anchor="middle">Quality Score</text>
-                    <text x="94" y="148" font-size="16" font-weight="800" fill="#9A6B2F" text-anchor="middle">SLA</text>
-                    <text x="94" y="166" font-size="9" font-weight="600" fill="#4A5550" text-anchor="middle">Daily Adherence</text>
-                    <text x="226" y="148" font-size="16" font-weight="800" fill="#1B4332" text-anchor="middle">ERR</text>
-                    <text x="226" y="166" font-size="9" font-weight="600" fill="#4A5550" text-anchor="middle">Error Tracking</text>
-                </svg>`
-            },
-            {
-                badge: 'SLA 05',
-                org: 'Optum • MIS Operations',
-                title: 'Daily Queue Upload & SLA Tracker',
-                challenge: 'High-volume daily work inventory required error-free uploads and balanced queue allocation across operational queues.',
-                impact: 'Maintained clean, high-integrity reporting databases and automated daily/weekly/monthly Excel checks to safeguard SLA adherence.',
-                tools: ['Queue Analysis', 'Excel', 'Database Hygiene', 'MIS Reporting'],
-                svg: `<svg viewBox="0 0 320 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="320" height="220" fill="#EDF3F0"/>
-                    <rect x="18" y="18" width="284" height="184" rx="14" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="1.5"/>
-                    <rect x="38" y="128" width="26" height="44" rx="6" fill="#2D6A4F"/>
-                    <rect x="78" y="96" width="26" height="76" rx="6" fill="#1B4332"/>
-                    <rect x="118" y="110" width="26" height="62" rx="6" fill="#9A6B2F"/>
-                    <rect x="158" y="76" width="26" height="96" rx="6" fill="#1B4332"/>
-                    <rect x="198" y="90" width="26" height="82" rx="6" fill="#B07D3A"/>
-                    <rect x="238" y="64" width="26" height="108" rx="6" fill="#2D6A4F"/>
-                    <line x1="32" y1="84" x2="288" y2="84" stroke="#9A6B2F" stroke-width="2" stroke-dasharray="5 4"/>
-                    <line x1="32" y1="172" x2="288" y2="172" stroke="#E4E0D8" stroke-width="1.5"/>
-                </svg>`
-            },
-            {
-                badge: 'DATA 06',
-                org: 'Global Services • Life-Science',
-                title: 'Quotation & Purchase Order Database',
-                challenge: 'Customer quotations, product catalogs, and PO lifecycles needed structured Excel tracking for responsive client coordination.',
-                impact: 'Streamlined order status visibility and centralized customer/product master records from Jan 2019 through Jul 2020.',
-                tools: ['Excel', 'Pivot Tables', 'XLOOKUP / VLOOKUP', 'Operations'],
-                svg: `<svg viewBox="0 0 320 220" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="320" height="220" fill="#F7F6F2"/>
-                    <rect x="18" y="18" width="284" height="184" rx="14" fill="#FFFFFF" stroke="#E4E0D8" stroke-width="1.5"/>
-                    <rect x="34" y="38" width="252" height="24" rx="6" fill="#1B4332"/>
-                    <rect x="34" y="72" width="252" height="20" rx="5" fill="#EDF3F0"/>
-                    <rect x="34" y="100" width="252" height="20" rx="5" fill="#F8F2E8"/>
-                    <rect x="34" y="128" width="252" height="20" rx="5" fill="#EDF3F0"/>
-                    <rect x="34" y="156" width="252" height="20" rx="5" fill="#F8F2E8"/>
-                    <circle cx="268" cy="82" r="5" fill="#9A6B2F"/>
-                    <circle cx="268" cy="110" r="5" fill="#1B4332"/>
-                    <circle cx="268" cy="138" r="5" fill="#9A6B2F"/>
-                    <circle cx="268" cy="166" r="5" fill="#2D6A4F"/>
-                </svg>`
-            }
-        ];
+    <div class="mt-14 grid gap-6 sm:mt-20 sm:gap-8 lg:grid-cols-2" id="work-grid">
+      <div class="flex flex-col gap-6 sm:gap-8" id="col-a"></div>
+      <div class="flex flex-col gap-6 sm:gap-8 lg:mt-28" id="col-b"></div>
+    </div>
+  </div>
+</section>
 
-        // ==========================================
-        // 2. 60FPS 3D SHOWCASE ENGINE
-        // ==========================================
-        const N = portfolioCards.length;
-        let targetIndex = 0;
-        let currentIndex = 0;
-        let lastActiveInt = -1;
-        let autoOrbit = true;
-        let isHovered = false;
-        let isDragging = false;
-        let dragStartX = 0;
-        let dragStartTarget = 0;
-        let dragMoved = false;
-        let lastFrameTime = performance.now();
+<!-- ============================================================
+     WHAT I DO  (lime)
+     ============================================================ -->
+<section id="services" data-nav class="relative rounded-[2.5rem] bg-lime py-20 text-ink sm:rounded-[4.5rem] sm:py-28">
+  <div class="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
+    <p class="font-mono text-xs uppercase tracking-[.18em] text-ink/70" data-reveal>(03) What I do</p>
+    <h2 data-split class="mt-5 max-w-5xl font-display text-[clamp(2.6rem,7.6vw,6.6rem)] font-extrabold uppercase leading-[.9] tracking-[-0.03em]">I turn numbers into next steps.</h2>
 
-        const cardStates = portfolioCards.map(() => ({
-            tx: 0, ty: 0, scale: 1, opacity: 1, blur: 0, zIndex: 500
-        }));
-        let cardElements = [];
+    <ul class="mt-14 border-t border-ink/25 sm:mt-20" id="svc-list">
+      <li data-reveal class="svc group border-b border-ink/25">
+        <div class="grid items-start gap-4 px-2 py-8 sm:px-6 sm:py-10 md:grid-cols-12 md:gap-8">
+          <span class="font-mono text-sm md:col-span-1">01</span>
+          <h3 class="font-display text-[clamp(1.7rem,3.6vw,3rem)] font-bold leading-[1] tracking-[-0.03em] md:col-span-5">ETL &amp; Data Cleaning</h3>
+          <div class="md:col-span-5">
+            <p class="text-lg leading-relaxed opacity-85">Pulling sales, fulfillment and web-traffic data from Amazon, Shopify, ShipBob, GA4 and company sites into clean, reliable models.</p>
+            <div class="mt-4 flex flex-wrap gap-2 font-mono text-xs"><span class="svc-tag rounded-full border border-ink/40 px-3 py-1">Power Query</span><span class="svc-tag rounded-full border border-ink/40 px-3 py-1">SQL</span><span class="svc-tag rounded-full border border-ink/40 px-3 py-1">Advanced Excel</span></div>
+          </div>
+          <span class="svc-arrow hidden size-12 place-items-center place-self-end rounded-full bg-ink text-lime md:col-span-1 md:grid"><svg class="size-5"><use href="#i-right"/></svg></span>
+        </div>
+      </li>
+      <li data-reveal class="svc group border-b border-ink/25">
+        <div class="grid items-start gap-4 px-2 py-8 sm:px-6 sm:py-10 md:grid-cols-12 md:gap-8">
+          <span class="font-mono text-sm md:col-span-1">02</span>
+          <h3 class="font-display text-[clamp(1.7rem,3.6vw,3rem)] font-bold leading-[1] tracking-[-0.03em] md:col-span-5">BI Dashboards &amp; DAX</h3>
+          <div class="md:col-span-5">
+            <p class="text-lg leading-relaxed opacity-85">Interactive Power BI dashboards and Excel reports that track sales trends, conversion rates, inventory health and marketing ROI.</p>
+            <div class="mt-4 flex flex-wrap gap-2 font-mono text-xs"><span class="svc-tag rounded-full border border-ink/40 px-3 py-1">Power BI</span><span class="svc-tag rounded-full border border-ink/40 px-3 py-1">DAX</span><span class="svc-tag rounded-full border border-ink/40 px-3 py-1">GA4</span></div>
+          </div>
+          <span class="svc-arrow hidden size-12 place-items-center place-self-end rounded-full bg-ink text-lime md:col-span-1 md:grid"><svg class="size-5"><use href="#i-right"/></svg></span>
+        </div>
+      </li>
+      <li data-reveal class="svc group border-b border-ink/25">
+        <div class="grid items-start gap-4 px-2 py-8 sm:px-6 sm:py-10 md:grid-cols-12 md:gap-8">
+          <span class="font-mono text-sm md:col-span-1">03</span>
+          <h3 class="font-display text-[clamp(1.7rem,3.6vw,3rem)] font-bold leading-[1] tracking-[-0.03em] md:col-span-5">Automation: Apps Script, VBA &amp; AI</h3>
+          <div class="md:col-span-5">
+            <p class="text-lg leading-relaxed opacity-85">Recurring reports, Google Sheets workflows, anomaly checks and data summaries on autopilot &mdash; reducing manual reporting turnaround.</p>
+            <div class="mt-4 flex flex-wrap gap-2 font-mono text-xs"><span class="svc-tag rounded-full border border-ink/40 px-3 py-1">Apps Script</span><span class="svc-tag rounded-full border border-ink/40 px-3 py-1">VBA</span><span class="svc-tag rounded-full border border-ink/40 px-3 py-1">Claude</span></div>
+          </div>
+          <span class="svc-arrow hidden size-12 place-items-center place-self-end rounded-full bg-ink text-lime md:col-span-1 md:grid"><svg class="size-5"><use href="#i-right"/></svg></span>
+        </div>
+      </li>
+      <li data-reveal class="svc group border-b border-ink/25">
+        <div class="grid items-start gap-4 px-2 py-8 sm:px-6 sm:py-10 md:grid-cols-12 md:gap-8">
+          <span class="font-mono text-sm md:col-span-1">04</span>
+          <h3 class="font-display text-[clamp(1.7rem,3.6vw,3rem)] font-bold leading-[1] tracking-[-0.03em] md:col-span-5">Warehouse &amp; Stakeholder Insights</h3>
+          <div class="md:col-span-5">
+            <p class="text-lg leading-relaxed opacity-85">ShipBob inventory tracking and daily stock monitoring to prevent stockouts and overstocks, with concise briefings for marketing, logistics and leadership.</p>
+            <div class="mt-4 flex flex-wrap gap-2 font-mono text-xs"><span class="svc-tag rounded-full border border-ink/40 px-3 py-1">ShipBob</span><span class="svc-tag rounded-full border border-ink/40 px-3 py-1">PowerPoint</span><span class="svc-tag rounded-full border border-ink/40 px-3 py-1">Word</span></div>
+          </div>
+          <span class="svc-arrow hidden size-12 place-items-center place-self-end rounded-full bg-ink text-lime md:col-span-1 md:grid"><svg class="size-5"><use href="#i-right"/></svg></span>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
 
-        function buildSpatialCards() {
-            const viewport = document.getElementById('spatial-viewport');
-            const dotsEl = document.getElementById('spatial-dots');
-            if (!viewport || !dotsEl) return;
+<!-- ============================================================
+     EXPERIENCE  (ink)
+     ============================================================ -->
+<section id="experience" data-nav class="on-dark relative -mt-12 rounded-t-[2.5rem] bg-ink pb-24 pt-32 text-paper sm:-mt-20 sm:rounded-t-[4.5rem] sm:pb-32 sm:pt-44">
+  <div class="mx-auto grid w-full max-w-[1320px] gap-12 px-5 sm:px-8 lg:grid-cols-12">
+    <div class="lg:col-span-4">
+      <div class="lg:sticky lg:top-28">
+        <p class="font-mono text-xs uppercase tracking-[.18em] text-paper/60" data-reveal>(04) Experience</p>
+        <h2 data-split class="mt-5 font-display text-[clamp(2.8rem,7vw,6rem)] font-extrabold uppercase leading-[.88] tracking-[-0.03em]">My<br>journey<span class="text-lime">.</span></h2>
+        <p class="mt-6 max-w-xs text-paper/65" data-reveal>From claims and sales coordination to analytics and automation &mdash; 2019 to today.</p>
+      </div>
+    </div>
 
-            const cardsMarkup = portfolioCards.map((c, idx) => `
-                <article class="spatial-card" data-idx="${idx}" aria-label="${c.title}">
-                    <div class="relative w-full h-[64%] overflow-hidden bg-alabasterCanvas border-b border-stoneBorder">
-                        <span class="absolute top-3 left-3 z-10 px-2.5 py-0.5 rounded-full ombre-btn-bg text-pureWhite text-[10px] font-bold tracking-wide shadow-sm">${c.badge}</span>
-                        ${c.svg}
-                    </div>
-                    <div class="h-[36%] p-4 bg-pureWhite dark:bg-forestSlate flex flex-col justify-between">
-                        <div>
-                            <span class="block text-[10px] font-bold uppercase tracking-wider text-bronze dark:text-champagneBronze truncate mb-1">${c.org}</span>
-                            <h3 class="font-display font-bold text-sm text-inkDark dark:text-nightInk leading-snug line-clamp-2">${c.title}</h3>
-                        </div>
-                        <div class="flex items-center justify-between pt-1">
-                            <span class="text-[10px] font-semibold text-inkMuted/85 dark:text-nightMuted/85">Inspect details</span>
-                            <span class="w-6 h-6 rounded-full bg-bronzeSoft dark:bg-pineObsidian border border-bronzeBorder dark:border-champagneBronze/30 flex items-center justify-center text-forestDeep dark:text-champagneBronze">
-                                <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                            </span>
-                        </div>
-                    </div>
-                </article>
-            `).join('');
+    <div class="space-y-6 lg:col-span-8">
+      <!-- ICP -->
+      <article data-reveal class="rounded-[2rem] border border-white/10 bg-ink-2 p-6 sm:p-10">
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <h3 class="font-display text-3xl font-bold leading-none tracking-[-0.03em] sm:text-4xl">Data Analyst</h3>
+            <p class="mt-3 font-medium text-lime">ICP Solutions (Especially Yours) &mdash; Hyderabad</p>
+          </div>
+          <span class="inline-flex items-center gap-2 rounded-full bg-lime px-4 py-2 font-mono text-xs font-medium uppercase tracking-wider text-ink"><i class="size-2 animate-pulse rounded-full bg-ink"></i>Sep 2025 &ndash; Present</span>
+        </div>
+        <ul class="mt-8 space-y-4 text-[1.05rem] leading-relaxed text-paper/75">
+          <li class="flex gap-4"><i class="mt-[.7em] size-2 shrink-0 rotate-45 bg-lime"></i><span><b class="font-semibold text-paper">ETL &amp; Data Cleaning:</b> Extracted, cleaned, and modeled multi-channel sales, fulfillment, and web traffic data from Amazon, Shopify, ShipBob, Google Analytics (GA4), and company sites using Power Query, SQL, and Advanced Excel.</span></li>
+          <li class="flex gap-4"><i class="mt-[.7em] size-2 shrink-0 rotate-45 bg-lime"></i><span><b class="font-semibold text-paper">BI Dashboards &amp; DAX:</b> Built interactive Power BI dashboards and Excel reports with DAX measures&mdash;incorporating Google Analytics (GA4) traffic, user behavior, and funnel metrics&mdash;to track sales trends, conversion rates, inventory health, and marketing ROI.</span></li>
+          <li class="flex gap-4"><i class="mt-[.7em] size-2 shrink-0 rotate-45 bg-lime"></i><span><b class="font-semibold text-paper">Automation (Apps Script, VBA &amp; AI):</b> Automated recurring reports, Google Sheets workflows (Apps Script), anomaly checks, and data summaries using VBA macros and Claude (AI), reducing manual reporting turnaround.</span></li>
+          <li class="flex gap-4"><i class="mt-[.7em] size-2 shrink-0 rotate-45 bg-lime"></i><span><b class="font-semibold text-paper">Warehouse Management &amp; Stakeholder Insights:</b> Managed warehouse inventory tracking via ShipBob, monitored daily stock levels to prevent stockouts/overstocks, and delivered concise PowerPoint and Word briefings to marketing, logistics, and leadership teams.</span></li>
+        </ul>
+      </article>
 
-            viewport.insertAdjacentHTML('beforeend', cardsMarkup);
-            cardElements = Array.from(viewport.querySelectorAll('.spatial-card'));
+      <!-- Optum -->
+      <article data-reveal class="rounded-[2rem] border border-white/10 bg-ink-2 p-6 sm:p-10">
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <h3 class="font-display text-3xl font-bold leading-none tracking-[-0.03em] sm:text-4xl">Optum</h3>
+            <p class="mt-3 font-medium text-lime">UnitedHealth Group &mdash; Hyderabad</p>
+          </div>
+          <span class="rounded-full border border-white/25 px-4 py-2 font-mono text-xs font-medium uppercase tracking-wider text-paper">Aug 2020 &ndash; Dec 2024</span>
+        </div>
 
-            cardElements.forEach((el, idx) => {
-                el.addEventListener('click', () => {
-                    if (dragMoved) return;
-                    const activeIdx = ((Math.round(currentIndex) % N) + N) % N;
-                    if (idx === activeIdx) {
-                        openCaseStudy(idx);
-                    } else {
-                        const rel = getSignedModulo(idx - targetIndex, N);
-                        targetIndex += rel;
-                    }
-                });
-            });
+        <div class="mt-8 divide-y divide-white/10">
+          <div class="pb-8">
+            <div class="flex flex-wrap items-baseline justify-between gap-2"><h4 class="font-display text-xl font-bold tracking-tight sm:text-2xl">MIS Analyst</h4><span class="font-mono text-xs uppercase tracking-wider text-paper/55">Mar 2023 &ndash; Dec 2024</span></div>
+            <ul class="mt-4 space-y-3 text-[1.05rem] leading-relaxed text-paper/75">
+              <li class="flex gap-4"><i class="mt-[.7em] size-2 shrink-0 rotate-45 bg-lime"></i><span><b class="font-semibold text-paper">Monthly Scorecards:</b> Consolidated target, error, and quality metrics across operational teams to design and publish monthly performance scorecards.</span></li>
+              <li class="flex gap-4"><i class="mt-[.7em] size-2 shrink-0 rotate-45 bg-lime"></i><span><b class="font-semibold text-paper">MIS Reporting &amp; Databases:</b> Built daily/weekly/monthly Excel and Power BI reports while maintaining clean, high-integrity databases to spot trends and quality gaps.</span></li>
+            </ul>
+          </div>
+          <div class="py-8">
+            <div class="flex flex-wrap items-baseline justify-between gap-2"><h4 class="font-display text-xl font-bold tracking-tight sm:text-2xl">MIS Executive</h4><span class="font-mono text-xs uppercase tracking-wider text-paper/55">Mar 2022 &ndash; Mar 2023</span></div>
+            <ul class="mt-4 space-y-3 text-[1.05rem] leading-relaxed text-paper/75">
+              <li class="flex gap-4"><i class="mt-[.7em] size-2 shrink-0 rotate-45 bg-lime"></i><span><b class="font-semibold text-paper">Inventory &amp; Queue Upload:</b> Uploaded and tracked daily work inventory across systems to ensure accurate allocation and SLA adherence.</span></li>
+            </ul>
+          </div>
+          <div class="pt-8">
+            <div class="flex flex-wrap items-baseline justify-between gap-2"><h4 class="font-display text-xl font-bold tracking-tight sm:text-2xl">Claims Associate</h4><span class="font-mono text-xs uppercase tracking-wider text-paper/55">Aug 2020 &ndash; Feb 2022</span></div>
+            <ul class="mt-4 space-y-3 text-[1.05rem] leading-relaxed text-paper/75">
+              <li class="flex gap-4"><i class="mt-[.7em] size-2 shrink-0 rotate-45 bg-lime"></i><span><b class="font-semibold text-paper">Claims Processing:</b> Processed medical claims accurately within turnaround standards using Pega, Unet, and Unex.</span></li>
+              <li class="flex gap-4"><i class="mt-[.7em] size-2 shrink-0 rotate-45 bg-lime"></i><span><b class="font-semibold text-paper">Manual Adjudication:</b> Handled claims that fell outside automatic adjudication, reviewing and adjusting them according to guidelines.</span></li>
+              <li class="flex gap-4"><i class="mt-[.7em] size-2 shrink-0 rotate-45 bg-lime"></i><span><b class="font-semibold text-paper">Health Plan Rules:</b> Applied plan rules across product lines, including deductibles, coinsurance, copays, out-of-pocket limits, and state variations.</span></li>
+              <li class="flex gap-4"><i class="mt-[.7em] size-2 shrink-0 rotate-45 bg-lime"></i><span><b class="font-semibold text-paper">Compliance &amp; Documentation:</b> Verified coverage and maintained accurate records in line with company policies, documentation standards, and operational directives.</span></li>
+            </ul>
+          </div>
+        </div>
+      </article>
 
-            dotsEl.innerHTML = portfolioCards.map((c, idx) => `
-                <button type="button" onclick="goToCard(${idx})" aria-label="Go to ${c.title}"
-                    class="spatial-dot h-2 rounded-full transition-all duration-300 ${idx === 0 ? 'w-6 ombre-btn-bg' : 'w-2 bg-stoneBorder dark:bg-sageEmerald/30 hover:bg-bronze/80 dark:hover:bg-champagneBronze/80'}">
-                </button>
-            `).join('');
-        }
+      <!-- Global Services -->
+      <article data-reveal class="rounded-[2rem] border border-white/10 bg-ink-2 p-6 sm:p-10">
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <h3 class="font-display text-3xl font-bold leading-none tracking-[-0.03em] sm:text-4xl">Sales Coordinator</h3>
+            <p class="mt-3 font-medium text-lime">Global Services &mdash; Hyderabad</p>
+          </div>
+          <span class="rounded-full border border-white/25 px-4 py-2 font-mono text-xs font-medium uppercase tracking-wider text-paper">Jan 2019 &ndash; Jul 2020</span>
+        </div>
+        <ul class="mt-8 space-y-4 text-[1.05rem] leading-relaxed text-paper/75">
+          <li class="flex gap-4"><i class="mt-[.7em] size-2 shrink-0 rotate-45 bg-lime"></i><span><b class="font-semibold text-paper">Operations &amp; Data Tracking:</b> Managed client quotations, tracked PO statuses, and maintained customer/product databases in Excel for a life-science distributor.</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
 
-        function getSignedModulo(diff, n) {
-            let r = ((diff % n) + n) % n;
-            if (r >= n / 2) r -= n;
-            return r;
-        }
+<!-- ============================================================
+     SKILLS
+     ============================================================ -->
+<section id="skills" data-nav class="relative -mt-12 rounded-t-[2.5rem] bg-paper pb-24 pt-28 sm:-mt-20 sm:rounded-t-[4.5rem] sm:pb-32 sm:pt-40">
+  <div class="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
+    <p class="font-mono text-xs uppercase tracking-[.18em] text-mute" data-reveal>(05) Skills &amp; tools</p>
+    <h2 data-split class="mt-5 font-display text-[clamp(2.8rem,8.4vw,7.4rem)] font-extrabold uppercase leading-[.88] tracking-[-0.03em]"><span class="rounded-[.12em] bg-lime px-[.1em]">Toolbox.</span></h2>
 
-        function computeOrbitalTransform(i, progress, stageWidth) {
-            const stageScale = Math.min(1, Math.max(0.58, stageWidth / 960));
-            const angle = ((i - progress) / N) * Math.PI * 2;
-            const depthNorm = (Math.cos(angle) + 1) / 2;
-            const tx = Math.sin(angle) * (350 * stageScale);
-            const ty = (1 - Math.cos(angle)) * (-14 * stageScale);
-            const scale = 0.48 + depthNorm * 0.56;
-            const opacity = 0.28 + depthNorm * 0.72;
-            const zIndex = Math.round(depthNorm * 1000);
-            const blur = depthNorm < 0.25 ? (0.25 - depthNorm) * 2.5 : 0;
-            const isActive = depthNorm > 0.92;
-            return { tx, ty, scale, opacity, blur, zIndex, isActive };
-        }
+    <div class="mt-14 grid gap-x-10 gap-y-12 sm:mt-20 md:grid-cols-2">
+      <div data-reveal>
+        <h3 class="flex items-center gap-3 border-b border-ink pb-4 font-display text-2xl font-bold tracking-tight"><span class="font-mono text-xs font-medium text-mute">01</span>BI &amp; Visualization</h3>
+        <ul class="mt-6 flex flex-wrap gap-2.5">
+          <li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Power BI</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">DAX</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Power Query</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Interactive Dashboards</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Monthly Scorecards</li>
+        </ul>
+      </div>
+      <div data-reveal style="--d:100ms">
+        <h3 class="flex items-center gap-3 border-b border-ink pb-4 font-display text-2xl font-bold tracking-tight"><span class="font-mono text-xs font-medium text-mute">02</span>Automation &amp; AI</h3>
+        <ul class="mt-6 flex flex-wrap gap-2.5">
+          <li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Google Sheets Automation (Apps Script)</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">VBA Macros</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">AI Report Automation (Claude)</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Advanced Excel (Pivot, VLOOKUP, XLOOKUP)</li>
+        </ul>
+      </div>
+      <div data-reveal>
+        <h3 class="flex items-center gap-3 border-b border-ink pb-4 font-display text-2xl font-bold tracking-tight"><span class="font-mono text-xs font-medium text-mute">03</span>Data &amp; Analytics</h3>
+        <ul class="mt-6 flex flex-wrap gap-2.5">
+          <li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">SQL</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Google Analytics (GA4)</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Data Cleaning &amp; ETL</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Inventory &amp; Queue Analysis</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Error &amp; KPI Tracking</li>
+        </ul>
+      </div>
+      <div data-reveal style="--d:100ms">
+        <h3 class="flex items-center gap-3 border-b border-ink pb-4 font-display text-2xl font-bold tracking-tight"><span class="font-mono text-xs font-medium text-mute">04</span>Tools &amp; Domain</h3>
+        <ul class="mt-6 flex flex-wrap gap-2.5">
+          <li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Warehouse Management (ShipBob)</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Claims Processing (Pega, Unet, Unex)</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">MS Office (Word, PowerPoint)</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Amazon</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Shopify</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Stakeholder Reporting</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 
-        function updateActiveUI(activeIdx) {
-            const card = portfolioCards[activeIdx];
-            if (!card) return;
-            const metaEl = document.getElementById('active-card-meta');
-            const titleEl = document.getElementById('active-card-title');
-            const counterEl = document.getElementById('spatial-counter');
-            if (metaEl) metaEl.textContent = card.org;
-            if (titleEl) titleEl.textContent = card.title;
-            if (counterEl) counterEl.textContent = `0${activeIdx + 1} / 0${N}`;
+<!-- ============================================================
+     EDUCATION
+     ============================================================ -->
+<section id="education" data-nav class="relative bg-paper pb-24 sm:pb-32">
+  <div class="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
+    <div class="border-t border-ink/15 pt-16 sm:pt-24">
+      <p class="font-mono text-xs uppercase tracking-[.18em] text-mute" data-reveal>(06) Education &amp; research</p>
+      <h2 data-split class="mt-5 font-display text-[clamp(2.8rem,8.4vw,7.4rem)] font-extrabold uppercase leading-[.88] tracking-[-0.03em]">Where I<br><span class="rounded-[.12em] bg-lime px-[.1em]">learned.</span></h2>
+    </div>
 
-            document.querySelectorAll('.spatial-dot').forEach((dot, idx) => {
-                dot.className = idx === activeIdx
-                    ? 'spatial-dot h-2 w-6 rounded-full transition-all duration-300 ombre-btn-bg'
-                    : 'spatial-dot h-2 w-2 rounded-full transition-all duration-300 bg-stoneBorder dark:bg-sageEmerald/30 hover:bg-bronze/80 dark:hover:bg-champagneBronze/80';
-            });
-        }
+    <div class="mt-14 grid gap-6 sm:mt-20 lg:grid-cols-12">
+      <div class="lg:col-span-7" data-reveal>
+        <ul class="divide-y divide-ink/15 border-y border-ink/15">
+          <li class="flex items-center justify-between gap-6 py-7"><div><h3 class="font-display text-xl font-bold tracking-tight sm:text-2xl">M. Pharmacy (Analysis)</h3><p class="mt-1 text-mute">Nirmala College of Pharmacy &middot; 2016</p></div><span class="font-display text-4xl font-extrabold tracking-[-0.04em] sm:text-5xl"><span class="rounded-lg bg-lime px-2">88%</span></span></li>
+          <li class="flex items-center justify-between gap-6 py-7"><div><h3 class="font-display text-xl font-bold tracking-tight sm:text-2xl">B. Pharmacy</h3><p class="mt-1 text-mute">Bapatla College of Pharmacy &middot; 2014</p></div><span class="font-display text-4xl font-extrabold tracking-[-0.04em] sm:text-5xl">70%</span></li>
+          <li class="flex items-center justify-between gap-6 py-7"><div><h3 class="font-display text-xl font-bold tracking-tight sm:text-2xl">Intermediate &amp; S.S.C.</h3><p class="mt-1 text-mute">Vijayawada &middot; 2010, 2008</p></div><span class="text-right font-display text-2xl font-extrabold tracking-[-0.03em] sm:text-3xl">75.9% / 68%</span></li>
+        </ul>
+      </div>
 
-        function animateSpatialCarousel(now) {
-            const dt = Math.min(0.05, (now - lastFrameTime) / 1000);
-            lastFrameTime = now;
+      <div class="space-y-6 lg:col-span-5">
+        <div data-reveal class="rounded-[2rem] bg-ink p-7 text-paper sm:p-9">
+          <p class="font-mono text-xs uppercase tracking-[.16em] text-lime">Awards &amp; research</p>
+          <p class="mt-4 font-display text-2xl font-bold leading-tight tracking-tight sm:text-[1.7rem]">1st &amp; 2nd Prize winner. 5 papers published &amp; presented, including the 67th IPC.</p>
+        </div>
+        <div data-reveal style="--d:100ms" class="rounded-[2rem] border border-ink/15 p-7 sm:p-9">
+          <p class="font-mono text-xs uppercase tracking-[.16em] text-mute">Key strengths</p>
+          <ul class="mt-4 flex flex-wrap gap-2.5">
+            <li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Analytical problem-solving</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Attention to detail</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Fast learner</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Collaborative team player</li><li class="tag-pill rounded-full border border-ink/30 px-4 py-2 text-[.95rem] font-medium">Adaptable</li>
+          </ul>
+          <p class="mt-8 font-mono text-xs uppercase tracking-[.16em] text-mute">Outside work</p>
+          <p class="mt-3 text-lg leading-relaxed">Playing shuttle (badminton), art &amp; craft, and learning new tools &amp; technologies.</p>
+          <p class="mt-6 font-mono text-xs uppercase tracking-[.16em] text-mute">Languages</p>
+          <p class="mt-3 text-lg">English, Telugu, Hindi</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-            if (autoOrbit && !isHovered && !isDragging && !isModalOpen()) {
-                targetIndex += dt * 0.26;
-            }
+<!-- ============================================================
+     CONTACT  (lime)
+     ============================================================ -->
+<section id="contact" data-nav class="relative overflow-hidden rounded-t-[2.5rem] bg-lime pb-16 pt-20 text-ink sm:rounded-t-[4.5rem] sm:pb-20 sm:pt-28">
+  <svg class="pointer-events-none absolute -right-10 top-10 size-40 animate-spin-slow text-ink/10 sm:size-72" aria-hidden="true"><use href="#st-burst"/></svg>
+  <div class="relative mx-auto w-full max-w-[1320px] px-5 sm:px-8">
+    <p class="font-mono text-xs uppercase tracking-[.18em] text-ink/70" data-reveal>(07) Contact</p>
+    <h2 data-split class="mt-5 font-display text-[clamp(3.4rem,13vw,12rem)] font-extrabold uppercase leading-[.84] tracking-[-0.035em]">Let&rsquo;s<br>talk.</h2>
+    <p class="mt-8 max-w-xl text-xl leading-relaxed" data-reveal>Available for Data Analyst, Business Intelligence, Power BI and reporting automation opportunities.</p>
 
-            currentIndex += (targetIndex - currentIndex) * (isDragging ? 0.28 : 0.1);
+    <a href="mailto:pillalavanya04@gmail.com" data-reveal data-cursor="Email" class="mt-12 block break-all font-display text-[clamp(1.55rem,5.4vw,4.6rem)] font-bold leading-[1.05] tracking-[-0.035em] underline decoration-ink/30 decoration-[.06em] underline-offset-[.12em] transition hover:decoration-ink">pillalavanya04@gmail.com</a>
 
-            const viewport = document.getElementById('spatial-viewport');
-            const stageWidth = viewport ? viewport.clientWidth : 960;
+    <div class="mt-10 flex flex-wrap gap-3" data-reveal>
+      <button type="button" data-copy="pillalavanya04@gmail.com" data-msg="Email copied to clipboard" data-magnetic class="inline-flex items-center gap-3 rounded-full bg-ink px-7 py-4 font-semibold text-paper transition hover:bg-paper hover:text-ink"><svg class="size-4"><use href="#i-copy"/></svg>Copy email</button>
+      <a href="tel:+919985485301" data-magnetic class="inline-flex items-center gap-3 rounded-full border border-ink px-7 py-4 font-semibold transition hover:bg-ink hover:text-paper">+91 9985485301</a>
+      <a href="https://www.linkedin.com/in/pilla-lavanya-13568112a/" target="_blank" rel="noopener noreferrer me" data-magnetic class="inline-flex items-center gap-3 rounded-full border border-ink px-7 py-4 font-semibold transition hover:bg-ink hover:text-paper">LinkedIn <svg class="size-4"><use href="#i-right"/></svg></a>
+      <a href="Lavanya_Pothina_Data_Analyst_Resume.pdf" download data-magnetic class="inline-flex items-center gap-3 rounded-full border border-ink px-7 py-4 font-semibold transition hover:bg-ink hover:text-paper"><svg class="size-4"><use href="#i-dl"/></svg>Download resume</a>
+    </div>
 
-            const activeInt = ((Math.round(currentIndex) % N) + N) % N;
-            if (activeInt !== lastActiveInt) {
-                lastActiveInt = activeInt;
-                updateActiveUI(activeInt);
-            }
+    <div class="mt-20 flex flex-wrap items-end justify-between gap-6 border-t border-ink/25 pt-8 font-medium sm:mt-28">
+      <p>Hyderabad, Telangana &middot; India</p>
+      <p class="font-mono text-xs uppercase tracking-[.14em]">&copy; <span id="year"></span> Lavanya Pothina</p>
+      <a href="#top" class="group inline-flex items-center gap-3 font-semibold">Back to top <span class="grid size-11 place-items-center rounded-full bg-ink text-lime transition-transform duration-500 group-hover:-translate-y-1"><svg class="size-4 -rotate-90"><use href="#i-right"/></svg></span></a>
+    </div>
+  </div>
+</section>
 
-            for (let i = 0; i < N; i++) {
-                const target = computeOrbitalTransform(i, currentIndex, stageWidth);
-                const st = cardStates[i];
+</main>
 
-                st.tx += (target.tx - st.tx) * 0.16;
-                st.ty += (target.ty - st.ty) * 0.16;
-                st.scale += (target.scale - st.scale) * 0.16;
-                st.opacity += (target.opacity - st.opacity) * 0.16;
-                st.blur += (target.blur - st.blur) * 0.16;
-                st.zIndex = target.zIndex;
+<div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 z-[250] flex items-center gap-3 rounded-full bg-ink px-6 py-4 text-sm font-semibold text-paper shadow-2xl">
+  <svg class="size-4 text-lime"><use href="#i-check"/></svg><span id="toast-text">Copied</span>
+</div>
 
-                const el = cardElements[i];
-                if (!el) continue;
-                el.style.transform = `translate3d(calc(-50% + ${st.tx.toFixed(2)}px), calc(-50% + ${st.ty.toFixed(2)}px), 0) scale(${st.scale.toFixed(4)})`;
-                el.style.opacity = st.opacity.toFixed(3);
-                el.style.zIndex = String(st.zIndex);
-                el.style.filter = st.blur > 0.08 ? `blur(${st.blur.toFixed(2)}px)` : 'none';
-                el.classList.toggle('is-active', target.isActive);
-            }
+<!-- ============ CASE-STUDY MODAL ============ -->
+<div id="modal" class="fixed inset-0 z-[150] grid place-items-center bg-ink/70 p-4 backdrop-blur-sm sm:p-8 no-print" role="dialog" aria-modal="true" aria-labelledby="m-title" aria-hidden="true">
+  <div class="sheet flex max-h-[92vh] w-full max-w-3xl flex-col overflow-hidden rounded-[2rem] bg-paper text-ink shadow-2xl">
+    <div class="flex items-start justify-between gap-4 border-b border-ink/10 px-6 py-5 sm:px-8">
+      <div class="min-w-0">
+        <p id="m-org" class="font-mono text-xs uppercase tracking-[.14em] text-mute"></p>
+        <h3 id="m-title" class="mt-2 font-display text-2xl font-extrabold leading-tight tracking-[-0.03em] sm:text-3xl"></h3>
+      </div>
+      <button id="m-close" type="button" class="grid size-11 shrink-0 place-items-center rounded-full bg-ink text-paper transition hover:bg-lime hover:text-ink" aria-label="Close case study"><svg class="size-5"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="space-y-7 overflow-y-auto px-6 py-6 sm:px-8 sm:py-8">
+      <div id="m-art" class="art play grid h-56 place-items-center overflow-hidden rounded-[1.5rem] p-6 sm:h-72"></div>
+      <div class="grid gap-7 sm:grid-cols-2">
+        <div><h4 class="font-mono text-xs uppercase tracking-[.16em] text-mute">The challenge</h4><p id="m-challenge" class="mt-3 text-lg leading-relaxed"></p></div>
+        <div><h4 class="font-mono text-xs uppercase tracking-[.16em] text-mute">What I did</h4><p id="m-impact" class="mt-3 text-lg leading-relaxed"></p></div>
+      </div>
+      <div><h4 class="font-mono text-xs uppercase tracking-[.16em] text-mute">Tools</h4><ul id="m-tools" class="mt-3 flex flex-wrap gap-2"></ul></div>
+    </div>
+  </div>
+</div>
 
-            requestAnimationFrame(animateSpatialCarousel);
-        }
+<script>
+(function () {
+  'use strict';
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
 
-        function stepCarousel(delta) {
-            targetIndex = Math.round(targetIndex) + delta;
-        }
+  try {
 
-        function goToCard(idx) {
-            const rel = getSignedModulo(idx - targetIndex, N);
-            targetIndex += rel;
-        }
+  /* ---------- starburst sticker geometry ---------- */
+  (function () {
+    var n = 14, pts = [];
+    for (var i = 0; i < n * 2; i++) {
+      var r = i % 2 === 0 ? 49 : 38, a = (Math.PI * i) / n - Math.PI / 2;
+      pts.push((50 + r * Math.cos(a)).toFixed(2) + ',' + (50 + r * Math.sin(a)).toFixed(2));
+    }
+    $('#burst-poly').setAttribute('points', pts.join(' '));
+  })();
 
-        function toggleAutoOrbit() {
-            autoOrbit = !autoOrbit;
-            const pauseIcon = document.getElementById('orbit-pause-icon');
-            const playIcon = document.getElementById('orbit-play-icon');
-            const label = document.getElementById('orbit-toggle-label');
-            if (pauseIcon) pauseIcon.classList.toggle('hidden', !autoOrbit);
-            if (playIcon) playIcon.classList.toggle('hidden', autoOrbit);
-            if (label) label.textContent = autoOrbit ? 'Auto-Orbit: On' : 'Auto-Orbit: Off';
-        }
+  /* ---------- tools marquee ---------- */
+  (function () {
+    var items = ['Power BI', 'DAX', 'Power Query', 'SQL', 'Google Analytics 4', 'Advanced Excel', 'VBA', 'Apps Script', 'Claude AI', 'ShipBob', 'Amazon', 'Shopify', 'KPI Scorecards', 'ETL'];
+    var group = '<div class="flex shrink-0 items-center">' + items.map(function (t) {
+      return '<span class="px-6 font-display text-3xl font-extrabold uppercase tracking-[-0.03em] sm:px-8 sm:text-5xl">' + t + '</span><svg class="size-6 shrink-0 sm:size-9"><use href="#st-burst"/></svg>';
+    }).join('') + '</div>';
+    $('#track').innerHTML = group + group;
+  })();
 
-        // ==========================================
-        // 3. CASE STUDY MODAL, SKILLS FILTER & HELPERS
-        // ==========================================
-        function isModalOpen() {
-            const m = document.getElementById('case-study-modal');
-            return m && !m.classList.contains('hidden');
-        }
+  /* ---------- split text into words ---------- */
+  var wordIndex = 0;
+  function splitNode(node) {
+    Array.prototype.slice.call(node.childNodes).forEach(function (c) {
+      if (c.nodeType === 3) {
+        var frag = document.createDocumentFragment();
+        c.textContent.split(/(\s+)/).forEach(function (p) {
+          if (!p) return;
+          if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(' ')); return; }
+          var s = document.createElement('span'); s.className = 'w'; s.style.setProperty('--i', wordIndex++); s.textContent = p; frag.appendChild(s);
+        });
+        c.parentNode.replaceChild(frag, c);
+      } else if (c.nodeType === 1) {
+        var name = c.nodeName.toLowerCase();
+        if (name === 'br') return;
+        if (name === 'svg') { var wrap = document.createElement('span'); wrap.className = 'w'; wrap.style.setProperty('--i', wordIndex++); c.parentNode.insertBefore(wrap, c); wrap.appendChild(c); return; }
+        if (c.textContent.trim()) splitNode(c);
+      }
+    });
+  }
+  $$('[data-split]').forEach(function (el) { wordIndex = 0; splitNode(el); });
 
-        function openActiveCaseStudy() {
-            const activeIdx = ((Math.round(targetIndex) % N) + N) % N;
-            openCaseStudy(activeIdx);
-        }
+  /* ---------- scroll-scrubbed statement ---------- */
+  var scrub = $('[data-scrub]'), scrubWords = [];
+  if (scrub) {
+    (function build(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (c) {
+        if (c.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          c.textContent.split(/(\s+)/).forEach(function (p) {
+            if (!p) return;
+            if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(' ')); return; }
+            var s = document.createElement('span'); s.className = 'sw'; s.textContent = p; frag.appendChild(s); scrubWords.push(s);
+          });
+          c.parentNode.replaceChild(frag, c);
+        } else if (c.nodeName === 'MARK') { c.classList.add('sw'); scrubWords.push(c); }
+      });
+    })(scrub);
+  }
+  var lastLit = -1;
+  function updateScrub() {
+    if (!scrub) return;
+    if (reduce) { scrubWords.forEach(function (w) { w.classList.add('lit'); }); return; }
+    var r = scrub.getBoundingClientRect(), vh = innerHeight;
+    var p = clamp((vh * 0.82 - r.top) / (r.height * 0.85 + vh * 0.12), 0, 1);
+    var n = Math.round(p * scrubWords.length);
+    if (n === lastLit) return; lastLit = n;
+    scrubWords.forEach(function (w, i) { w.classList.toggle('lit', i < n); });
+  }
 
-        function openCaseStudy(idx) {
-            const c = portfolioCards[idx];
-            if (!c) return;
-            const orgEl = document.getElementById('modal-org');
-            const titleEl = document.getElementById('modal-title');
-            const svgEl = document.getElementById('modal-svg');
-            const chalEl = document.getElementById('modal-challenge');
-            const impEl = document.getElementById('modal-impact');
-            const toolsEl = document.getElementById('modal-tools');
+  /* ---------- reveal observer (hero waits for preloader) ---------- */
+  var pageReady = false, waiting = [];
+  function countUp(el) {
+    if (el._counted) return; el._counted = true;
+    var end = +el.dataset.count, suf = el.dataset.suffix || '';
+    if (reduce) { el.textContent = end + suf; return; }
+    var t0 = performance.now(), dur = 1500;
+    (function step(now) {
+      var k = clamp((now - t0) / dur, 0, 1), e = 1 - Math.pow(1 - k, 4);
+      el.textContent = Math.round(end * e) + (k >= 1 ? suf : '');
+      if (k < 1) requestAnimationFrame(step);
+    })(t0);
+  }
+  function reveal(el) {
+    el.classList.add('in');
+    $$('[data-count]', el).forEach(countUp);
+  }
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target);
+      if (e.target.hasAttribute('data-hero') && !pageReady) { waiting.push(e.target); return; }
+      reveal(e.target);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' }) : null;
+  function observeAll() {
+    $$('[data-split], [data-reveal]').forEach(function (el) { if (io) io.observe(el); else reveal(el); });
+  }
 
-            if (orgEl) orgEl.textContent = c.org;
-            if (titleEl) titleEl.textContent = c.title;
-            if (svgEl) svgEl.innerHTML = c.svg;
-            if (chalEl) chalEl.textContent = c.challenge;
-            if (impEl) impEl.textContent = c.impact;
-            if (toolsEl) {
-                toolsEl.innerHTML = c.tools
-                    .map(t => `<span class="px-2.5 py-1 rounded-lg bg-forestSoft dark:bg-pineObsidian border border-forestBorder dark:border-sageEmerald/25 text-xs font-semibold text-forestDeep dark:text-sageEmerald">${t}</span>`)
-                    .join('');
-            }
+  /* ---------- preloader ---------- */
+  var loader = $('#loader');
+  function finishLoad() {
+    if (pageReady) return;
+    pageReady = true; waiting.forEach(reveal); waiting = [];
+    if (loader) { loader.classList.add('out'); setTimeout(function () { if (loader) loader.remove(); }, 1100); }
+  }
+  var seen = false; try { seen = sessionStorage.getItem('lp-seen') === '1'; } catch (e) {}
+  if (reduce || seen) { if (loader) loader.remove(); loader = null; pageReady = true; observeAll(); }
+  else {
+    observeAll();
+    var p = 0, ln = $('#loader-n'), lb = $('#loader-bar');
+    var tick = setInterval(function () {
+      p += (1 - p) * 0.12 + 0.012;
+      if (p >= 0.995) { p = 1; clearInterval(tick); setTimeout(finishLoad, 260); }
+      ln.textContent = Math.round(p * 100); lb.style.setProperty('--p', p.toFixed(3));
+    }, 30);
+    setTimeout(finishLoad, 4000);
+    try { sessionStorage.setItem('lp-seen', '1'); } catch (e) {}
+  }
 
-            const m = document.getElementById('case-study-modal');
-            if (m) {
-                m.classList.remove('hidden');
-                m.classList.add('flex');
-                document.body.style.overflow = 'hidden';
-            }
-        }
+  /* ---------- marquee (speeds up while scrolling) ---------- */
+  var marquees = $$('[data-marquee]').map(function (m) {
+    return { track: $('.marquee-track', m), base: +(m.dataset.speed || 60), x: 0, w: 0 };
+  });
+  var scrollVel = 0, lastY = scrollY, lastT = performance.now();
+  function marqueeLoop(now) {
+    var dt = Math.min(0.05, (now - lastT) / 1000); lastT = now;
+    var dy = scrollY - lastY; lastY = scrollY;
+    scrollVel += ((Math.abs(dy) / Math.max(dt, .001)) - scrollVel) * 0.08;
+    marquees.forEach(function (m) {
+      if (!m.w) m.w = m.track.firstElementChild ? m.track.firstElementChild.getBoundingClientRect().width : 0;
+      if (!m.w) return;
+      m.x -= (m.base + Math.min(scrollVel * 0.35, 600)) * dt;
+      if (m.x <= -m.w) m.x += m.w;
+      m.track.style.transform = 'translate3d(' + m.x.toFixed(1) + 'px,0,0)';
+    });
+    requestAnimationFrame(marqueeLoop);
+  }
+  if (!reduce) requestAnimationFrame(marqueeLoop);
+  addEventListener('resize', function () { marquees.forEach(function (m) { m.w = 0; }); });
 
-        function closeCaseStudy() {
-            const m = document.getElementById('case-study-modal');
-            if (!m) return;
-            m.classList.add('hidden');
-            m.classList.remove('flex');
-            document.body.style.overflow = '';
-        }
+  /* ---------- scroll handlers: nav hide, scrub ---------- */
+  var nav = $('#nav'), menuOpen = false, prevY = scrollY, ticking = false;
+  function onScroll() {
+    var y = scrollY;
+    if (!menuOpen) {
+      if (y > prevY + 6 && y > 240) nav.classList.add('hide');
+      else if (y < prevY - 6 || y < 120) nav.classList.remove('hide');
+    }
+    prevY = y; updateScrub(); ticking = false;
+  }
+  addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  addEventListener('resize', updateScrub);
+  updateScrub();
 
-        function filterSkills(cat, btn) {
-            document.querySelectorAll('.skill-filter-btn').forEach(b => {
-                b.className = 'tactile-btn skill-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold text-inkMuted dark:text-nightMuted';
-            });
-            if (btn) {
-                btn.className = 'tactile-btn skill-filter-btn px-3 py-1.5 rounded-xl text-xs font-semibold ombre-btn-bg text-pureWhite';
-            }
+  /* ---------- active nav link ---------- */
+  var links = $$('[data-link]');
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); }); });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    $$('section[data-nav]').forEach(function (s) { spy.observe(s); });
+  }
 
-            document.querySelectorAll('.skill-card').forEach(card => {
-                card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
-            });
-        }
+  /* ---------- hero parallax ---------- */
+  var heroGrid = $('#hero-grid');
+  if (fine && !reduce && heroGrid) {
+    heroGrid.addEventListener('pointermove', function (e) {
+      var r = heroGrid.getBoundingClientRect();
+      heroGrid.style.setProperty('--mx', (((e.clientX - r.left) / r.width) * 2 - 1).toFixed(3));
+      heroGrid.style.setProperty('--my', (((e.clientY - r.top) / r.height) * 2 - 1).toFixed(3));
+    });
+  }
 
-        let toastTimer = null;
-        function showToast(message) {
-            const toast = document.getElementById('copy-toast');
-            const textEl = document.getElementById('copy-toast-text');
-            if (!toast || !textEl) return;
-            textEl.textContent = message;
-            toast.classList.add('is-visible');
-            clearTimeout(toastTimer);
-            toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 2400);
-        }
+  /* ---------- magnetic buttons ---------- */
+  if (fine && !reduce) {
+    $$('[data-magnetic]').forEach(function (b) {
+      b.addEventListener('pointermove', function (e) {
+        var r = b.getBoundingClientRect();
+        b.style.translate = ((e.clientX - r.left - r.width / 2) * 0.22).toFixed(1) + 'px ' + ((e.clientY - r.top - r.height / 2) * 0.3).toFixed(1) + 'px';
+      });
+      b.addEventListener('pointerleave', function () { b.style.translate = ''; });
+    });
+  }
 
-        function copyToClipboard(text, message) {
-            const ta = document.createElement('textarea');
-            ta.value = text;
-            ta.style.position = 'fixed';
-            ta.style.opacity = '0';
-            document.body.appendChild(ta);
-            ta.select();
-            try {
-                document.execCommand('copy');
-                showToast(message || 'Copied to clipboard!');
-            } catch (e) {
-                showToast('Unable to copy');
-            }
-            document.body.removeChild(ta);
-        }
+  /* ---------- custom cursor ---------- */
+  var cur = $('#cursor');
+  if (fine && !reduce && cur) {
+    var cx = 0, cy = 0, tx = 0, ty = 0, started = false, label = $('span', cur);
+    var cursorLoop = function () { if (!started) return; cx += (tx - cx) * 0.22; cy += (ty - cy) * 0.22; cur.style.transform = 'translate3d(' + cx.toFixed(1) + 'px,' + cy.toFixed(1) + 'px,0)'; requestAnimationFrame(cursorLoop); };
+    addEventListener('pointermove', function (e) {
+      tx = e.clientX; ty = e.clientY;
+      if (!started) { started = true; cx = tx; cy = ty; cur.classList.add('on'); requestAnimationFrame(cursorLoop); }
+      var t = e.target.closest ? e.target.closest('[data-cursor], a, button') : null;
+      if (t && t.hasAttribute('data-cursor')) { label.textContent = t.getAttribute('data-cursor'); cur.classList.add('label'); cur.classList.remove('big'); }
+      else if (t) { cur.classList.remove('label'); cur.classList.add('big'); }
+      else { cur.classList.remove('label', 'big'); }
+    }, { passive: true });
+    document.addEventListener('mouseleave', function () { cur.classList.remove('on'); started = false; });
+  }
 
-        function initHeroNameAnimation() {
-            const nameEl = document.getElementById('hero-name');
-            if (!nameEl) return;
-            const words = nameEl.textContent.trim().split(/\s+/);
-            let charIdx = 0;
+  /* ---------- mobile menu ---------- */
+  var menu = $('#menu'), mbtn = $('#menu-btn');
+  function setMenu(open) {
+    menuOpen = open; menu.classList.toggle('open', open); menu.setAttribute('aria-hidden', String(!open)); mbtn.setAttribute('aria-expanded', String(open));
+    document.body.classList.toggle('is-locked', open);
+    if (open) { nav.classList.remove('hide'); setTimeout(function () { $('#menu-close').focus(); }, 80); } else mbtn.focus({ preventScroll: true });
+  }
+  mbtn.addEventListener('click', function () { setMenu(true); });
+  $('#menu-close').addEventListener('click', function () { setMenu(false); });
+  $$('#menu a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
 
-            nameEl.innerHTML = words.map((word, wIdx) => {
-                const letters = Array.from(word).map(ch => {
-                    const delay = (charIdx * 0.045).toFixed(3);
-                    charIdx++;
-                    return `<span class="char" style="animation-delay:${delay}s">${ch}</span>`;
-                }).join('');
-                return `<span class="word-mask">${letters}</span>${wIdx < words.length - 1 ? '<span class="inline-block w-3 sm:w-4">&nbsp;</span>' : ''}`;
-            }).join('');
+  /* ---------- CASE STUDIES ---------- */
+  var S = {
+    lime:  '--bg:#C8FF3D;--fg:#0E0E0C;--ac:#FFFFFF;--gbg:#0E0E0C;--gfg:#C8FF3D',
+    ink:   '--bg:#0E0E0C;--fg:#F3F2EC;--ac:#C8FF3D;--gbg:#C8FF3D;--gfg:#0E0E0C',
+    white: '--bg:#FFFFFF;--fg:#0E0E0C;--ac:#C8FF3D;--gbg:#0E0E0C;--gfg:#C8FF3D'
+  };
+  var cases = [
+    { n: 'BI 01', org: 'ICP Solutions · Power BI & GA4', title: 'Multi-Channel E-Commerce & GA4 Funnel', s: 'lime',
+      challenge: 'Amazon, Shopify and GA4 web-behavior data lived in separate places, which made it slow to judge campaign ROI and the conversion funnel.',
+      impact: 'Cleaned and modeled the sources with Power Query and SQL, then built Power BI dashboards with DAX measures to track sales trends, conversion rates and marketing ROI.',
+      tools: ['Power BI', 'DAX', 'Power Query', 'Google Analytics (GA4)', 'SQL'],
+      svg: '<svg viewBox="0 0 400 260"><rect class="a-fg gx" style="--g:0" x="20" y="14" width="360" height="46" rx="23"/><rect class="a-ac gx" style="--g:1" x="62" y="72" width="276" height="46" rx="23"/><rect class="a-fg gx" style="--g:2" x="104" y="130" width="192" height="46" rx="23"/><rect class="a-ac gx" style="--g:3" x="146" y="188" width="108" height="46" rx="23"/><text class="t-bg" x="200" y="42" font-size="14" text-anchor="middle">GA4 SESSIONS</text><text class="t-ac" x="200" y="100" font-size="14" text-anchor="middle">PRODUCT VIEWS</text><text class="t-bg" x="200" y="158" font-size="14" text-anchor="middle">ADD TO CART</text><text class="t-ac" x="200" y="216" font-size="14" text-anchor="middle">ORDERS</text></svg>' },
+    { n: 'AI 02', org: 'ICP Solutions · Automation', title: 'AI, VBA & Apps Script Automation', s: 'ink',
+      challenge: 'Recurring reports, anomaly checks and data summaries took a lot of manual spreadsheet work to keep up to date.',
+      impact: 'Automated recurring reports, Google Sheets workflows, anomaly checks and summaries with VBA macros, Apps Script and Claude, reducing manual reporting turnaround.',
+      tools: ['Google Sheets Automation (Apps Script)', 'VBA Macros', 'Claude AI', 'Advanced Excel'],
+      svg: '<svg viewBox="0 0 400 260"><rect x="10" y="88" width="98" height="84" rx="22" fill="none" class="a-line gx" style="--g:0" stroke-width="3"/><rect class="a-fg gx" style="--g:1" x="150" y="52" width="110" height="156" rx="26"/><rect class="a-ac gx" style="--g:2" x="302" y="88" width="88" height="84" rx="22"/><line class="a-line flow" x1="108" y1="130" x2="150" y2="130" stroke-width="3"/><line class="a-line flow" x1="260" y1="130" x2="302" y2="130" stroke-width="3"/><text class="t-fg" x="59" y="127" font-size="13" text-anchor="middle">SHEETS</text><text class="t-fg" x="59" y="145" font-size="13" text-anchor="middle">DATA</text><text class="t-bg" x="205" y="108" font-size="12" text-anchor="middle">APPS SCRIPT</text><text class="t-bg" x="205" y="132" font-size="12" text-anchor="middle">+ VBA +</text><text class="t-bg" x="205" y="156" font-size="12" text-anchor="middle">CLAUDE</text><text class="t-ac" x="346" y="135" font-size="12" text-anchor="middle">BRIEFING</text></svg>' },
+    { n: 'WMS 03', org: 'ICP Solutions · Warehouse', title: 'Warehouse Management & ShipBob Tracking', s: 'white',
+      challenge: 'Fast-moving SKUs made it easy to run out of top sellers or sit on too much slow-moving stock.',
+      impact: 'Managed warehouse inventory tracking in ShipBob and monitored daily stock levels to prevent stockouts and overstocks, sharing concise briefings with marketing, logistics and leadership.',
+      tools: ['ShipBob (WMS)', 'Warehouse Management', 'PowerPoint', 'Word', 'Amazon', 'Shopify'],
+      svg: '<svg viewBox="0 0 400 260"><text class="t-fg" x="10" y="26" font-size="14">SHIPBOB · DAILY STOCK</text><rect class="a-soft" x="10" y="48" width="380" height="30" rx="15"/><rect class="a-fg gx" style="--g:0" x="10" y="48" width="300" height="30" rx="15"/><rect class="a-soft" x="10" y="100" width="380" height="30" rx="15"/><rect class="a-ac gx" style="--g:1" x="10" y="100" width="214" height="30" rx="15" stroke="#0E0E0C" stroke-width="2"/><rect class="a-soft" x="10" y="152" width="380" height="30" rx="15"/><rect class="a-fg gx" style="--g:2" x="10" y="152" width="120" height="30" rx="15"/><rect class="a-soft" x="10" y="204" width="380" height="30" rx="15"/><rect class="a-fg gx" style="--g:3" x="10" y="204" width="344" height="30" rx="15"/></svg>' },
+    { n: 'MIS 04', org: 'Optum · UnitedHealth Group', title: 'Healthcare Operations Monthly Scorecards', s: 'lime',
+      challenge: 'Operational leadership needed one consistent way to compare targets, error rates and quality across teams.',
+      impact: 'As MIS Analyst (Mar 2023 – Dec 2024), consolidated target, error and quality metrics into monthly performance scorecards, alongside daily, weekly and monthly Excel and Power BI reports.',
+      tools: ['Power BI', 'Excel', 'KPI Tracking', 'Stakeholder Reporting'],
+      svg: '<svg viewBox="0 0 400 260"><rect class="a-fg gy" style="--g:0" x="10" y="10" width="184" height="112" rx="24"/><rect class="a-ac gy" style="--g:1" x="206" y="10" width="184" height="112" rx="24"/><rect class="a-ac gy" style="--g:2" x="10" y="138" width="184" height="112" rx="24"/><rect class="a-fg gy" style="--g:3" x="206" y="138" width="184" height="112" rx="24"/><text class="t-bg" x="102" y="72" font-size="34" text-anchor="middle">KPI</text><text class="t-bg" x="102" y="98" font-size="11" text-anchor="middle">TARGET VS ACTUAL</text><text class="t-ac" x="298" y="72" font-size="34" text-anchor="middle">QA</text><text class="t-ac" x="298" y="98" font-size="11" text-anchor="middle">QUALITY SCORE</text><text class="t-ac" x="102" y="200" font-size="34" text-anchor="middle">SLA</text><text class="t-ac" x="102" y="226" font-size="11" text-anchor="middle">ADHERENCE</text><text class="t-bg" x="298" y="200" font-size="34" text-anchor="middle">ERR</text><text class="t-bg" x="298" y="226" font-size="11" text-anchor="middle">ERROR TRACKING</text></svg>' },
+    { n: 'SLA 05', org: 'Optum · MIS Operations', title: 'Daily Queue Upload & SLA Tracking', s: 'ink',
+      challenge: 'High-volume daily work had to be uploaded accurately and allocated across systems on time.',
+      impact: 'As MIS Executive (Mar 2022 – Mar 2023), uploaded and tracked daily work inventory across systems to keep allocation accurate and SLA adherence on track.',
+      tools: ['Excel', 'Queue Analysis', 'MIS Reporting', 'SLA Tracking'],
+      svg: '<svg viewBox="0 0 400 260"><rect class="a-fg gy" style="--g:0" x="14" y="150" width="46" height="90" rx="12"/><rect class="a-ac gy" style="--g:1" x="76" y="96" width="46" height="144" rx="12"/><rect class="a-fg gy" style="--g:2" x="138" y="120" width="46" height="120" rx="12"/><rect class="a-ac gy" style="--g:3" x="200" y="60" width="46" height="180" rx="12"/><rect class="a-fg gy" style="--g:4" x="262" y="86" width="46" height="154" rx="12"/><rect class="a-ac gy" style="--g:5" x="324" y="30" width="46" height="210" rx="12"/><line class="a-line flow" x1="0" y1="74" x2="400" y2="74" stroke-width="3"/><text class="t-fg" x="0" y="62" font-size="12">TARGET</text></svg>' },
+    { n: 'DATA 06', org: 'Global Services · Life-Science', title: 'Quotation & Purchase Order Tracking', s: 'white',
+      challenge: 'Client quotations, PO statuses and customer/product records needed structured tracking for responsive coordination.',
+      impact: 'Managed client quotations, tracked PO statuses and maintained customer and product databases in Excel for a life-science distributor (Jan 2019 – Jul 2020).',
+      tools: ['Excel', 'Databases', 'PO Tracking', 'Quotations'],
+      svg: '<svg viewBox="0 0 400 260"><rect class="a-fg gx" style="--g:0" x="10" y="10" width="380" height="42" rx="21"/><rect class="a-soft gx" style="--g:1" x="10" y="64" width="380" height="42" rx="21"/><rect class="a-soft gx" style="--g:2" x="10" y="118" width="380" height="42" rx="21"/><rect class="a-soft gx" style="--g:3" x="10" y="172" width="380" height="42" rx="21"/><circle class="a-ac" cx="360" cy="85" r="9" stroke="#0E0E0C" stroke-width="2"/><circle class="a-fg" cx="360" cy="139" r="9"/><circle class="a-ac" cx="360" cy="193" r="9" stroke="#0E0E0C" stroke-width="2"/><rect class="a-fg" x="30" y="80" width="110" height="10" rx="5"/><rect class="a-fg" x="30" y="134" width="150" height="10" rx="5"/><rect class="a-fg" x="30" y="188" width="90" height="10" rx="5"/><text class="t-bg" x="30" y="36" font-size="12">QUOTE · PO · STATUS</text></svg>' }
+  ];
 
-            const chars = Array.from(nameEl.querySelectorAll('.char'));
-            setTimeout(() => {
-                chars.forEach(c => c.classList.add('is-revealed'));
-            }, 1200);
+  var arrow = '<svg class="size-5"><use href="#i-ne"/></svg>';
+  cases.forEach(function (c, i) {
+    var el = document.createElement('article');
+    el.className = 'work-card group relative flex aspect-[4/5] cursor-pointer flex-col justify-between overflow-hidden rounded-[2rem] p-6 sm:p-8' + (c.s === 'white' ? ' ring-1 ring-ink/10' : '');
+    el.style.cssText = S[c.s] + ';background:var(--bg);color:var(--fg)';
+    el.setAttribute('data-cursor', 'View'); el.setAttribute('data-reveal', ''); el.setAttribute('role', 'button'); el.tabIndex = 0;
+    el.setAttribute('aria-label', 'Open case study: ' + c.title);
+    el.innerHTML =
+      '<div class="flex items-start justify-between gap-3"><span class="rounded-full border border-current px-3 py-1 font-mono text-xs uppercase tracking-wider">' + c.n + '</span><span class="text-right font-mono text-[11px] uppercase tracking-wider opacity-70">' + c.org + '</span></div>' +
+      '<div class="art mx-auto my-3 flex min-h-0 w-full max-w-[420px] flex-1 items-center">' + c.svg + '</div>' +
+      '<div class="flex items-end justify-between gap-4"><h3 class="font-display text-[1.65rem] font-bold leading-[1.02] tracking-[-0.03em] sm:text-[2rem]">' + c.title + '</h3><span class="go grid size-12 shrink-0 place-items-center rounded-full" style="background:var(--gbg);color:var(--gfg)">' + arrow + '</span></div>';
+    (i % 2 === 0 ? $('#col-a') : $('#col-b')).appendChild(el);
+    el.addEventListener('click', function () { openModal(i); });
+    el.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(i); } });
+    if (io) io.observe(el); else reveal(el);
+    if ('IntersectionObserver' in window) {
+      var po = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { $('.art', el).classList.add('play'); po.disconnect(); } }, { threshold: 0.35 });
+      po.observe(el);
+    } else $('.art', el).classList.add('play');
+  });
 
-            const triggerWaveAtPoint = (x, y) => {
-                const el = document.elementFromPoint(x, y);
-                if (el && el.classList.contains('char')) {
-                    el.classList.add('is-active-wave');
-                    clearTimeout(el._waveTimer);
-                    el._waveTimer = setTimeout(() => el.classList.remove('is-active-wave'), 360);
-                }
-            };
+  /* ---------- modal ---------- */
+  var modal = $('#modal'), lastFocus = null;
+  function modalOpen() { return modal.classList.contains('open'); }
+  function openModal(i) {
+    var c = cases[i]; lastFocus = document.activeElement;
+    $('#m-org').textContent = c.org; $('#m-title').textContent = c.title;
+    var art = $('#m-art'); art.style.cssText = S[c.s] + ';background:var(--bg);color:var(--fg)'; art.innerHTML = c.svg;
+    art.classList.remove('play'); void art.offsetWidth; art.classList.add('play');
+    $('#m-challenge').textContent = c.challenge; $('#m-impact').textContent = c.impact;
+    $('#m-tools').innerHTML = c.tools.map(function (t) { return '<li class="rounded-full border border-ink/30 px-4 py-2 text-sm font-medium">' + t + '</li>'; }).join('');
+    modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false'); document.body.classList.add('is-locked');
+    setTimeout(function () { $('#m-close').focus(); }, 60);
+  }
+  function closeModal() {
+    modal.classList.remove('open'); modal.setAttribute('aria-hidden', 'true'); document.body.classList.remove('is-locked');
+    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+  $('#m-close').addEventListener('click', closeModal);
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { if (modalOpen()) closeModal(); else if (menuOpen) setMenu(false); }
+    if (e.key === 'Tab' && (modalOpen() || menuOpen)) {
+      var scope = modalOpen() ? modal : menu, f = $$('button, a[href]', scope).filter(function (x) { return x.offsetParent !== null || x === document.activeElement; });
+      if (!f.length) return; var a = f[0], z = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
+      else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
+    }
+  });
 
-            nameEl.addEventListener('touchstart', (e) => {
-                if (e.touches[0]) triggerWaveAtPoint(e.touches[0].clientX, e.touches[0].clientY);
-            }, { passive: true });
-            nameEl.addEventListener('touchmove', (e) => {
-                if (e.touches[0]) triggerWaveAtPoint(e.touches[0].clientX, e.touches[0].clientY);
-            }, { passive: true });
-        }
+  /* ---------- copy to clipboard + toast ---------- */
+  var toastTimer;
+  function toast(msg) { $('#toast-text').textContent = msg; $('#toast').classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(function () { $('#toast').classList.remove('show'); }, 2400); }
+  $$('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var txt = b.dataset.copy, msg = b.dataset.msg || 'Copied';
+      function fallback() { var ta = document.createElement('textarea'); ta.value = txt; ta.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); toast(msg); } catch (e) { toast('Could not copy'); } ta.remove(); }
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(function () { toast(msg); }, fallback); else fallback();
+    });
+  });
 
-        function initRoleRotator() {
-            const roleEl = document.getElementById('role-rotator-text');
-            if (!roleEl) return;
-            const phrases = [
-                'Business Intelligence & Power BI',
-                'E-Commerce & Warehouse Analytics (ShipBob)',
-                'AI, VBA & Apps Script Automation',
-                'GA4 Funnel & Executive KPI Scorecards'
-            ];
-            let pIdx = 0;
-            let cIdx = phrases[0].length;
-            let isDeleting = false;
+  $('#year').textContent = new Date().getFullYear();
 
-            function tick() {
-                const current = phrases[pIdx];
-                if (!isDeleting) {
-                    cIdx++;
-                    roleEl.textContent = current.slice(0, cIdx);
-                    if (cIdx === current.length) {
-                        isDeleting = true;
-                        setTimeout(tick, 2100);
-                        return;
-                    }
-                    setTimeout(tick, 44);
-                } else {
-                    cIdx--;
-                    roleEl.textContent = current.slice(0, cIdx);
-                    if (cIdx === 0) {
-                        isDeleting = false;
-                        pIdx = (pIdx + 1) % phrases.length;
-                        setTimeout(tick, 320);
-                        return;
-                    }
-                    setTimeout(tick, 24);
-                }
-            }
-            setTimeout(() => { isDeleting = true; tick(); }, 2200);
-        }
-
-        function initTactileButtons() {
-            const buttons = document.querySelectorAll('.tactile-btn');
-            buttons.forEach(btn => {
-                btn.addEventListener('pointermove', (e) => {
-                    if (e.pointerType !== 'mouse') return;
-                    const rect = btn.getBoundingClientRect();
-                    if (!rect.width || !rect.height) return;
-                    const x = e.clientX - rect.left;
-                    const y = e.clientY - rect.top;
-                    btn.style.setProperty('--btn-x', `${x.toFixed(1)}px`);
-                    btn.style.setProperty('--btn-y', `${y.toFixed(1)}px`);
-
-                    const magX = Math.max(-4, Math.min(4, ((x / rect.width) - 0.5) * 8));
-                    const magY = Math.max(-4, Math.min(4, ((y / rect.height) - 0.5) * 8));
-                    btn.style.setProperty('--mag-x', `${magX.toFixed(2)}px`);
-                    btn.style.setProperty('--mag-y', `${magY.toFixed(2)}px`);
-                });
-
-                btn.addEventListener('pointerleave', () => {
-                    btn.style.setProperty('--mag-x', '0px');
-                    btn.style.setProperty('--mag-y', '0px');
-                });
-
-                btn.addEventListener('pointerdown', (e) => {
-                    const rect = btn.getBoundingClientRect();
-                    const x = e.clientX - rect.left;
-                    const y = e.clientY - rect.top;
-                    btn.style.setProperty('--btn-x', `${x.toFixed(1)}px`);
-                    btn.style.setProperty('--btn-y', `${y.toFixed(1)}px`);
-
-                    btn.classList.add('is-pressing', 'is-touched');
-                    clearTimeout(btn._touchTimer);
-
-                    if (e.pointerType === 'touch' && navigator.vibrate) {
-                        try { navigator.vibrate(12); } catch (err) {}
-                    }
-
-                    const ripple = document.createElement('span');
-                    const size = Math.max(rect.width, rect.height);
-                    ripple.className = 'btn-ripple';
-                    ripple.style.width = `${size}px`;
-                    ripple.style.height = `${size}px`;
-                    ripple.style.left = `${x}px`;
-                    ripple.style.top = `${y}px`;
-                    btn.appendChild(ripple);
-                    setTimeout(() => ripple.remove(), 580);
-                });
-
-                const releaseTouch = () => {
-                    btn.classList.remove('is-pressing');
-                    clearTimeout(btn._touchTimer);
-                    btn._touchTimer = setTimeout(() => btn.classList.remove('is-touched'), 380);
-                };
-
-                btn.addEventListener('pointerup', releaseTouch);
-                btn.addEventListener('pointercancel', releaseTouch);
-            });
-        }
-
-        // ==========================================
-        // 4. SAFE BOOTSTRAP & EVENT BINDING
-        // ==========================================
-        let portfolioInitialized = false;
-        function initPortfolio() {
-            if (portfolioInitialized) return;
-            portfolioInitialized = true;
-
-            try {
-                const yearEl = document.getElementById('year');
-                if (yearEl) yearEl.textContent = new Date().getFullYear();
-
-                try {
-                    if (localStorage.getItem('lavanya-theme') === 'dark') {
-                        document.documentElement.classList.add('dark');
-                    }
-                } catch (e) {}
-
-                initHeroNameAnimation();
-                initRoleRotator();
-                initTactileButtons();
-
-                // 3D Showcase Carousel
-                buildSpatialCards();
-                updateActiveUI(0);
-                requestAnimationFrame(animateSpatialCarousel);
-
-                const viewport = document.getElementById('spatial-viewport');
-                const stageContainer = document.getElementById('spatial-stage-container');
-
-                if (stageContainer) {
-                    stageContainer.addEventListener('mouseenter', () => { isHovered = true; });
-                    stageContainer.addEventListener('mouseleave', () => { isHovered = false; });
-                }
-
-                if (viewport) {
-                    viewport.addEventListener('pointerdown', (e) => {
-                        isDragging = true;
-                        dragMoved = false;
-                        dragStartX = e.clientX;
-                        dragStartTarget = targetIndex;
-                        try {
-                            if (viewport.setPointerCapture) viewport.setPointerCapture(e.pointerId);
-                        } catch (err) {}
-                    });
-                    viewport.addEventListener('pointermove', (e) => {
-                        if (!isDragging) return;
-                        const dx = e.clientX - dragStartX;
-                        if (Math.abs(dx) > 6) dragMoved = true;
-                        targetIndex = dragStartTarget - dx / 180;
-                    });
-                    const endDrag = (e) => {
-                        isDragging = false;
-                        try {
-                            if (e && viewport.hasPointerCapture && viewport.hasPointerCapture(e.pointerId)) {
-                                viewport.releasePointerCapture(e.pointerId);
-                            }
-                        } catch (err) {}
-                    };
-                    viewport.addEventListener('pointerup', endDrag);
-                    viewport.addEventListener('pointercancel', endDrag);
-                }
-
-                // Day / Night Theme Toggle
-                const themeBtn = document.getElementById('theme-toggle');
-                const iconSun = document.getElementById('icon-sun');
-                const iconMoon = document.getElementById('icon-moon');
-                const syncThemeIcons = () => {
-                    const isDark = document.documentElement.classList.contains('dark');
-                    if (iconSun) iconSun.classList.toggle('hidden', !isDark);
-                    if (iconMoon) iconMoon.classList.toggle('hidden', isDark);
-                };
-                if (themeBtn) {
-                    themeBtn.addEventListener('click', () => {
-                        const isDark = document.documentElement.classList.toggle('dark');
-                        try { localStorage.setItem('lavanya-theme', isDark ? 'dark' : 'light'); } catch (e) {}
-                        syncThemeIcons();
-                    });
-                }
-                syncThemeIcons();
-
-                // Mobile Menu Toggle
-                const mobileBtn = document.getElementById('mobile-menu-btn');
-                const mobileNav = document.getElementById('mobile-nav');
-                if (mobileBtn && mobileNav) {
-                    mobileBtn.addEventListener('click', () => {
-                        const isHidden = mobileNav.classList.toggle('hidden');
-                        mobileBtn.setAttribute('aria-expanded', String(!isHidden));
-                    });
-                    document.querySelectorAll('.mobile-link').forEach(link => {
-                        link.addEventListener('click', () => {
-                            mobileNav.classList.add('hidden');
-                            mobileBtn.setAttribute('aria-expanded', 'false');
-                        });
-                    });
-                }
-
-                // Modal Backdrop & Keyboard Controls
-                const modal = document.getElementById('case-study-modal');
-                if (modal) {
-                    modal.addEventListener('click', (e) => {
-                        if (e.target === modal) closeCaseStudy();
-                    });
-                }
-                document.addEventListener('keydown', (e) => {
-                    if (e.key === 'Escape' && isModalOpen()) closeCaseStudy();
-                    if (!isModalOpen()) {
-                        if (e.key === 'ArrowRight') stepCarousel(1);
-                        if (e.key === 'ArrowLeft') stepCarousel(-1);
-                    }
-                });
-
-                // Scroll Reveal Observer with Fallback
-                const revealItems = document.querySelectorAll('.reveal');
-                if ('IntersectionObserver' in window) {
-                    const observer = new IntersectionObserver((entries) => {
-                        entries.forEach(entry => {
-                            if (entry.isIntersecting) {
-                                entry.target.classList.add('is-visible');
-                                observer.unobserve(entry.target);
-                            }
-                        });
-                    }, { threshold: 0.08 });
-                    revealItems.forEach(el => observer.observe(el));
-                } else {
-                    revealItems.forEach(el => el.classList.add('is-visible'));
-                }
-            } catch (err) {
-                console.error('Portfolio initialization error:', err);
-                document.querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'));
-            }
-        }
-
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', initPortfolio);
-        } else {
-            initPortfolio();
-        }
-    </script>
+  } catch (err) {
+    console.error('Portfolio script error:', err);
+    $$('[data-split], [data-reveal]').forEach(function (el) { el.classList.add('in'); });
+    $$('.sw').forEach(function (el) { el.classList.add('lit'); });
+    var l = document.getElementById('loader'); if (l) l.remove();
+  }
+})();
+</script>
 </body>
 </html>

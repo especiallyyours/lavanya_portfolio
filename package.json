@@ -1,0 +1,23 @@
+{
+  "name": "lavanya-portfolio",
+  "version": "1.0.0",
+  "description": "Lavanya Pothina - Data Analyst portfolio",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/styles.css --watch",
+    "build:css": "tailwindcss -i ./src/input.css -o ./assets/styles.css --minify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/especiallyyours/lavanya_portfolio.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/especiallyyours/lavanya_portfolio/issues"
+  },
+  "homepage": "https://github.com/especiallyyours/lavanya_portfolio#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "private": true
+}
